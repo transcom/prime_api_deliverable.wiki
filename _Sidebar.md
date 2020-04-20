@@ -1,5 +1,5 @@
-* Prime API Guide
-* Getting Started
+* [Home](https://github.com/transcom/prime_api_deliverable/wiki)
+* [Getting Started](https://github.com/transcom/prime_api_deliverable/wiki/Getting-Started)
 * [Authentication](https://github.com/transcom/prime_api_deliverable/wiki/Authentication)
   * [Mutual TLS](https://github.com/transcom/prime_api_deliverable/wiki/Authentication#mutual-tls)
   * [Local Setup](https://github.com/transcom/prime_api_deliverable/wiki/Authentication#local-setup)
