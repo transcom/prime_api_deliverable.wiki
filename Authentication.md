@@ -3,6 +3,6 @@ Introduction
 
 ### Mutual TLS
 
-### Local (self-signed certs)
+### Local Setup
 
-### Staging (CAC?)
+### Staging
