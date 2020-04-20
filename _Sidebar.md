@@ -1,12 +1,13 @@
-* Prime API Guide - Home
+* Prime API Guide
 * Getting Started
-* Authentication
-  * Mutual TLS
-  * Local Setup
-  * Staging
-* API Endpoints
-  * Documentation
-  * Using Postman
-  * Using the Prime API Client
-* Glossary
-* Sequence Diagram
+* [Authentication](https://github.com/transcom/prime_api_deliverable/wiki/Authentication)
+  * [Mutual TLS](https://github.com/transcom/prime_api_deliverable/wiki/Authentication#mutual-tls)
+  * [Local Setup](https://github.com/transcom/prime_api_deliverable/wiki/Authentication#local-setup)
+  * [Staging](https://github.com/transcom/prime_api_deliverable/wiki/Authentication#staging)
+* [API Endpoints](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints)
+  * [About](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints#about)
+  * [Documentation](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints#documentation-using-redoc)
+  * [Postman](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints#using-postman)
+  * [Prime API Client](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints#using-the-prime-api-client)
+* [Glossary](https://github.com/transcom/prime_api_deliverable/wiki/Glossary)
+* [Sequence Diagram](https://github.com/transcom/prime_api_deliverable/wiki/Sequence-Diagram)
