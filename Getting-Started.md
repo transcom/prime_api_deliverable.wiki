@@ -64,6 +64,8 @@ cd mymove
 * Copy `.envrc.local.template` to `.envrc.local` if you do not already have `.envrc.local`.
   * `cp .envrc.local.template .envrc.local`
 
+* #TODO: Explain which variables need to be manually replaced, if any.
+
 * Modify `/etc/hosts` to include the `prime`, `office`, and `milmove` hosts.
 ```
   echo "127.0.0.1 primelocal" | sudo tee -a /etc/hosts
