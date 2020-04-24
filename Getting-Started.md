@@ -1,16 +1,27 @@
-To develop using the Prime API, you'll need to do three things:
+Let's walk through setting up your environment to make your first API call to the Prime API.
 
-1. Install dependencies
-2. Run the Docker container
-3. Use Postman or the CLI API client to make API calls
+1. [Install dependencies](#install-dependencies)
+2. [Check out the MilMove project](#checkout-project)
+2. [Run the Docker container](#run-prime-docker)
+3. [Use the CLI Prime API Client](#run-prime-api-client)
 
 
 ## Install Dependencies
-You'll need to clone the MyMove repo to your local machine and install the necessary dependencies. Docker will help set up your environment, databases, and apps.
+Required Libraries:
+* [Homebrew](#homebrew)
+* [Go](#go)
+* [Docker](#docker)
+* [Docker Compose](#docker-compose)
+* [direnv](#direnv)
+* [jq](#jq)
+* [yarn](#yarn)
 
-* Homebrew
-  * Use the following command `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
-* Go
+
+### Homebrew
+* Use the following command to install:
+  `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+
+### Go
   * `brew install go`
   * **Notes**:
     * Current Go version:  go1.14 (released 2020/02/25)
@@ -22,21 +33,21 @@ You'll need to clone the MyMove repo to your local machine and install the neces
   * Apply the changes to your shell:
     * `source ~/.bash_profile`
     
-* Docker
+### Docker
   * Download the desktop app: https://www.docker.com/products/docker-desktop
   * Once downloaded, install and run. 
 
-* Docker Compose
+### Docker Compose
   * The Mac OS desktop app already includes Compose
   * For Windows, see Docker's installation instructions here: https://docs.docker.com/compose/install/
 
-* direnv
+### direnv
   * `direnv` should already be included as part of Homebrew. If you have any issues using the `direnv` command, please refer to these installation instructions: https://direnv.net/docs/installation.html
 
-* jq
+### jq
   * `brew install jq`
 
-* yarn
+### yarn
   * `brew install yarn`
 
 
@@ -61,10 +72,13 @@ cd mymove
 ```
 
 ## Run Prime Docker
-From the `/mymove` directory, run:
+Make sure you've [installed the dependencies](#install-dependencies) before proceeding. From the `/mymove` directory, run:
 `make run_prime_docker`
 
-Wait for the script to finish running. To verify your setup is working correctly, you can quickly test the API using the `prime-api-client` cli tool.
+Wait for the script to finish running. When finished, you should see [#TODO--get expected view/text].
+
+## Run Prime API Client
+To verify your setup is working correctly, you can quickly test the API using the `prime-api-client` CLI tool. For this example, we'll GET `/move-task-orders`, which returns an array of all move task orders.
 
 Run:
 `go run ./cmd/prime-api-client --insecure fetch-mtos`
@@ -94,7 +108,7 @@ You should see a response similar to:
     ]
 ```
 
-Congrats! You've made your first call to the Prime API. For more details on using the prime-api-client, visit the [Using the Prime API Client](#prime-api-client) section.
+Congrats! You've made your first call to the Prime API. For more details on using the Prime API Client, visit the [Using the Prime API Client](#prime-api-client) section. To learn more about available endpoints, visit [API Endpoints](#api-endpoints)
 
 ### Shutting down Docker
 When you're finished testing, remember to shut down the server:
