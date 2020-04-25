@@ -18,8 +18,9 @@ Required Libraries:
 
 
 ### Homebrew
-* Use the following command to install:
+* Use the following command to install Homebrew:
   `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+  * **Note**: You'll be prompted to install Xcode Command Line Tools if you don't have them already.
 
 ### Go
   * `brew install go`
