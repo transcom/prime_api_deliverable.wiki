@@ -19,7 +19,7 @@ Required Libraries:
 
 ### Homebrew
 * Use the following command to install Homebrew:
-  `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+  * `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
   * **Note**: You'll be prompted to install Xcode Command Line Tools if you don't have them already.
 
 ### Go
@@ -35,15 +35,35 @@ Required Libraries:
     * `source ~/.bash_profile`
     
 ### Docker
+* Install the Docker desktop app
   * Download the desktop app: https://www.docker.com/products/docker-desktop
   * Once downloaded, install and run. 
+* Or install Docker via Homebrew
+  * `brew cask install docker`
+  * `open /Applications/Docker.app`
 
 ### Docker Compose
   * The Mac OS desktop app already includes Compose
   * For Windows, see Docker's installation instructions here: https://docs.docker.com/compose/install/
 
 ### direnv
-  * `direnv` should already be included as part of Homebrew. If you have any issues using the `direnv` command, please refer to these installation instructions: https://direnv.net/docs/installation.html
+  * `brew install direnv`
+  * For direnv to work properly, it needs to be hooked into the shell.
+    * Once the hook is configured, restart your shell for direnv to be activated.
+
+#### BASH
+Add the following line at the end of your `~/.bash_profile`:
+
+`eval "$(direnv hook bash)"`
+
+Make sure it appears even after rvm, git-prompt and other shell extensions that manipulate the prompt.
+
+#### ZSH
+
+Add the following line at the end of the ~/.zshrc file:
+
+`eval "$(direnv hook zsh)"`
+
 
 ### jq
   * `brew install jq`
