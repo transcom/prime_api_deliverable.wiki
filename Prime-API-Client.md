@@ -73,6 +73,7 @@ For additional details on the endpoints, view the [API Endpoints documentation](
 
 ### Usage
 In your shell, run:
+
 ```bash
  prime-api-client --insecure fetch-mtos | jq
 ```
