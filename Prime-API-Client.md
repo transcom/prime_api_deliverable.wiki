@@ -69,7 +69,7 @@ For additional details on the endpoints, view the [API Endpoints documentation](
 
 ## Command: `fetch-mtos`
 * Fetches all move task orders
-  * GET `/move-task-orders`
+  * `GET /move-task-orders`
 
 ### Usage
 In your shell, run:
@@ -104,16 +104,17 @@ Sample output:
 
 ## Command: `update-mto-shipment`
 * Updates an existing mto shipment
-  * PUT `/move-task-orders/{moveTaskOrderID}/mto-shipments/{mtoShipmentID}`
+  * `PUT /move-task-orders/{moveTaskOrderID}/mto-shipments/{mtoShipmentID}`
 
 ### Usage
 In your shell, run:
-    ```sh
-    go run ./cmd/prime-api-client --insecure update-mto-shipment --etag {ETAG} --filename {PATH TO FILE} | jq
+    ```bash
+    prime-api-client --insecure update-mto-shipment --etag {ETAG} --filename {PATH TO FILE} | jq
     ```
 
 Sample Output:
-    ```json
+
+```json
          {
             "actualPickupDate": "2020-03-25",
             "agents": [
@@ -137,9 +138,9 @@ Sample Output:
             "moveTaskOrderID": "5d4b25bb-eb04-4c03-9a81-ee0398cb7791",
              ...
           }
-    ```
+```
 
-### Required Data #TODO - Refactor
+### Required Data (#TODO - Refactor)
 Before updating a shipment, you need to figure out the ID, the MTO ID, and the ETag of the shipment you'll be updating. You can accomplish this by using the `fetch-mtos` sub-command. You must also have data to pass in the form of a JSON file. Data must have at least the ID and MTO ID. Additionally, any field you are attempting to update should be part of this data. For example:
 
 ```json
@@ -157,7 +158,11 @@ Before updating a shipment, you need to figure out the ID, the MTO ID, and the E
 ---
 
 ## Command: `create-mto-service-item`
+* Creates a new mto service item for a shipment
+  * `POST /move-task-orders/{moveTaskOrderID}/mto-shipments/{mtoShipmentID}/mto-service-items`
 
+
+### Required Data (#TODO - Refactor)
 Before creating a new MTO service item, you need to figure out the ID and the MTO ID of the shipment you'll be updating. You can accomplish this by using the `fetch-mtos` sub-command. You must also have data to pass in the form of a JSON file. Data must have at least the ID and MTO ID plus the Model Type, Pickup Postal Code, and Reason for the new service item. For example:
 
   ```json
@@ -191,6 +196,7 @@ Before creating a new MTO service item, you need to figure out the ID and the MT
         }
       ```
 
-
+### Flags
+  `--insecure` - Skips TLS verification if you do not have a CAC
 
 
