@@ -1,10 +1,17 @@
 ## Introduction
 
 ## Mutual TLS
+When making web requests from a client (i.e. a web browser), it is extremely common for a client to verify that the server they are talking to is in fact the correct server. This is done by requesting a certificate from the server, and asking a Certificate Authority if that certificate is valid.
+
+In some cases, it's preferable to perform this verification for not only the server, but the client as well. This is called Mutual TLS authentication, and requires the client to send a valid, signed certificate to the server with each request.
+
+In order to interact with the Milmove API, you'll need to configure your API client to send a signed certificate for authentication in each request. Instructions to configure Postman are [here](#set-up-postman-for-mutual-tls).
 
 ## Local Setup
+* #TODO: Make sure they have or know how to generate certificates for their dev environments.
 
 ## Staging
+* #TODO: How does this work for staging?
 
 ## Set Up Postman for Mutual TLS
 If you are planning to use [Postman](https://www.getpostman.com/) for testing the api you will need to make the following changes to support Mutual TLS.
