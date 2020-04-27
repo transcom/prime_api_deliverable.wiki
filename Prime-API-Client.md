@@ -1,11 +1,17 @@
-Prime API Client, or `prime-api-client`, is a command-line tool for making API calls to the Prime API. This section details how to use the client to make API calls locally.
+The Prime API Client, or `prime-api-client`, is a command-line tool for making calls to the Prime API. This section details how to use the client to make API calls locally.
 
 ## Requirements
 You've successfully run the [Prime Docker](https://github.com/transcom/prime_api_deliverable/wiki/Getting-Started#run-prime-docker) via `make run_prime_docker`.
 
-## Usage
-* Navigate to the `transcom/mymove` directory on your local machine
-* 
+## Setup
+* Compile `prime-api-client` binary
+
+```bash
+$ rm -f bin/prime-api-client
+$ make bin/prime-api-client
+```
+
+
 ## Sub-commands
 
 - `fetch-mtos`
