@@ -99,7 +99,7 @@ Sample output:
 ```
 
 ### Flags
-  `--insecure` - Skips TLS verification if you do not have a CAC
+  * `--insecure` - Skips TLS verification if you do not have a CAC
 
 ----
 
@@ -154,8 +154,8 @@ Before updating a shipment, you need to figure out the ID, the MTO ID, and the E
 ```
 
 ### Flags
-  `--insecure` - Skips TLS verification if you do not have a CAC
-  `--filename {PATH/TO/FILE}` - JSON file containing data required for API call
+  * `--insecure` - Skips TLS verification if you do not have a CAC
+  * `--filename {PATH/TO/FILE}` - JSON file containing data required for API call
 
 ---
 
@@ -164,8 +164,28 @@ Before updating a shipment, you need to figure out the ID, the MTO ID, and the E
   * `POST /move-task-orders/{moveTaskOrderID}/mto-shipments/{mtoShipmentID}/mto-service-items`
 
 
+### Usage
+In your shell, run:
+```bash
+  prime-api-client --insecure create-mto-service-item --filename {PATH TO FILE} | jq
+```
+Sample Output:
+
+```json
+        {
+          "pickupPostalCode": "90802",
+          "reServiceCode": "DOFSIT",
+          "reason": "sometimes stuff happens",
+          "eTag": "MjAyMC0wMy0yNVQxNjowMTowMS41ODg0MTha",
+          "id": "10873d77-b617-40a3-a66d-3b8f4389ba5e",
+          "modelType": "MTOServiceItemDOFSIT",
+          "moveTaskOrderID": "5d4b25bb-eb04-4c03-9a81-ee0398cb7791",
+          "reServiceID": "998beda7-e390-4a83-b15e-578a24326937"
+        }
+ ```
+
 ### Required Data (#TODO - Refactor)
-Before creating a new MTO service item, you need to figure out the ID and the MTO ID of the shipment you'll be updating. You can accomplish this by using the `fetch-mtos` sub-command. You must also have data to pass in the form of a JSON file. Data must have at least the ID and MTO ID plus the Model Type, Pickup Postal Code, and Reason for the new service item. For example:
+Before creating a new MTO service item, you need to figure out the ID and the MTO ID of the shipment you'll be updating. You can accomplish this by using the `fetch-mtos` command. You must also have data to pass in the form of a JSON file. Data must have at least the ID and MTO ID plus the Model Type, Pickup Postal Code, and Reason for the new service item. For example:
 
   ```json
  {
@@ -177,28 +197,9 @@ Before creating a new MTO service item, you need to figure out the ID and the MT
  }
   ```
 
-  1. Run this command:
-
-      ```sh
-      go run ./cmd/prime-api-client --insecure create-mto-service-item --filename {PATH TO FILE} | jq
-      ```
-
-  2. If successful you should receive a response similar to:
-
-      ```json
-        {
-          "pickupPostalCode": "90802",
-          "reServiceCode": "DOFSIT",
-          "reason": "sometimes stuff happens",
-          "eTag": "MjAyMC0wMy0yNVQxNjowMTowMS41ODg0MTha",
-          "id": "10873d77-b617-40a3-a66d-3b8f4389ba5e",
-          "modelType": "MTOServiceItemDOFSIT",
-          "moveTaskOrderID": "5d4b25bb-eb04-4c03-9a81-ee0398cb7791",
-          "reServiceID": "998beda7-e390-4a83-b15e-578a24326937"
-        }
-      ```
 
 ### Flags
-  `--insecure` - Skips TLS verification if you do not have a CAC
+  * `--insecure` - Skips TLS verification if you do not have a CAC
+  * `--filename {PATH/TO/FILE}` - JSON file containing data required for API call
 
 
