@@ -5,6 +5,8 @@ ReDoc CLI uses the `prime.yaml` file committed to the master branch of the `tran
 
 If you have not already checked out the `transcom/mymove` repo, follow the instructions in [Getting Started: Checkout Project](https://github.com/transcom/prime_api_deliverable/wiki/Getting-Started#checkout-project).
 
+*Important*: Make sure to always pull the latest from `transcom/mymove` before generating docs in case there are any updates.
+
 ## Documentation Using ReDoc
 
 * Install redoc-cli
@@ -17,9 +19,10 @@ If you have not already checked out the `transcom/mymove` repo, follow the instr
  
 * View docs at `http://localhost:8080`
 
-* If successful, you should see a view similar to this (copy may be different from screenshot):
+* If successful, you should see the API endpoints documentation (copy may be different from screenshot):
 
-  
+  #TODO: upload screenshot
+
 
 ## Using Postman
 
