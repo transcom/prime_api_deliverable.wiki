@@ -24,7 +24,3 @@ If you have not already checked out the `transcom/mymove` repo, follow the instr
   * #TODO: upload screenshot
 
 
-## Using Postman
-
-* #TODO
-
