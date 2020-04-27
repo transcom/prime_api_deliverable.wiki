@@ -65,6 +65,7 @@ The tool uses the jq library to process JSON on the command line, which was inst
 
 For additional details on the endpoints, view the [API Endpoints documentation](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints).
 
+----
 
 ## Command: `fetch-mtos`
 * Fetches all move task orders
@@ -99,8 +100,7 @@ Sample output:
 ### Flags
   `--insecure` - Skips TLS verification if you do not have a CAC
 
-
-
+----
 
 ## Command: `update-mto-shipment`
 * Updates an existing mto shipment
@@ -150,8 +150,13 @@ Before updating a shipment, you need to figure out the ID, the MTO ID, and the E
 }
 ```
 
+### Flags
+  `--insecure` - Skips TLS verification if you do not have a CAC
+  `--filename {PATH/TO/FILE}` - JSON file containing data required for API call
 
-## Testing Prime API: Create MTO Service Item
+---
+
+## Command: `create-mto-service-item`
 
 Before creating a new MTO service item, you need to figure out the ID and the MTO ID of the shipment you'll be updating. You can accomplish this by using the `fetch-mtos` sub-command. You must also have data to pass in the form of a JSON file. Data must have at least the ID and MTO ID plus the Model Type, Pickup Postal Code, and Reason for the new service item. For example:
 
@@ -187,23 +192,5 @@ Before creating a new MTO service item, you need to figure out the ID and the MT
       ```
 
 
-## Quick Tricks
 
-You've seen this at the beginning of each command:
 
-```sh
-go run ./cmd/prime-api-client
-```
-
-You can shorten it by doing the following
-
-```sh
-rm -f bin/prime-api-client
-make bin/prime-api-client
-```
-
-Then every time you see `go run ./cmd/prime-api-client` you can replace it with simply `prime-api-client`. For example:
-
-```shell script
-prime-api-client --insecure fetch-mtos
-```
