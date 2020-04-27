@@ -8,6 +8,7 @@
   * [Mutual TLS](https://github.com/transcom/prime_api_deliverable/wiki/Authentication#mutual-tls)
   * [Local Setup](https://github.com/transcom/prime_api_deliverable/wiki/Authentication#local-setup)
   * [Staging](https://github.com/transcom/prime_api_deliverable/wiki/Authentication#staging)
+  * [Set Up Postman for Mutual TLS](https://github.com/transcom/prime_api_deliverable/wiki/Authentication#staging)
 * [API Endpoints](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints)
   * [About](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints#about)
   * [Documentation](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints#documentation-using-redoc)
