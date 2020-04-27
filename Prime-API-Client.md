@@ -1,7 +1,9 @@
 The Prime API Client, or `prime-api-client`, is a command-line tool for making calls to the Prime API. This section details how to use the client to make API calls locally.
 
+
 ## Requirements
 You've successfully run the [Prime Docker](https://github.com/transcom/prime_api_deliverable/wiki/Getting-Started#run-prime-docker) via `make run_prime_docker`.
+
 
 ## Setup
 * Compile `prime-api-client` binary
@@ -10,7 +12,9 @@ You've successfully run the [Prime Docker](https://github.com/transcom/prime_api
 rm -f bin/prime-api-client
 make bin/prime-api-client
 ```
+
 * To test, run `prime-api-client` in your shell. You'll see the available commands and optional flags:
+
 
 ```bash
 Prime API client
@@ -44,10 +48,10 @@ Flags:
       --tokenlabel string     Smart card: name of the token to use
 
 Use "prime-api-client [command] --help" for more information about a command.
-
-
 ```
 
+## jq Library
+The tool uses the jq library to process JSON on the command line, which was installed as a dependency for the Prime Docker. In the following examples, you'll see ` | jq` added on to the end of all commands.
 
 ## Commands
 
@@ -61,15 +65,18 @@ Use "prime-api-client [command] --help" for more information about a command.
 
 For additional details on the endpoints, view the [API Endpoints documentation](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints).
 
-## Testing Prime API: Fetch MTOS
 
-1. Run this command:
+## Command: `fetch-mtos`
+* Fetches all move task orders
+  * GET `/move-task-orders`
 
-    ```sh
-    go run ./cmd/prime-api-client --insecure fetch-mtos | jq
-    ```
+### Usage
+In your shell, run:
+```bash
+ prime-api-client --insecure fetch-mtos | jq
+```
 
-2. If successful you should receive a response similar to:
+Sample output:
 
     ```json
     [
@@ -89,26 +96,23 @@ For additional details on the endpoints, view the [API Endpoints documentation](
     ]
     ```
 
-## Testing Prime API: Update MTO Shipment
+### Flags
+  `--insecure` - Skips TLS verification if you do not have a CAC
 
-Before updating a shipment, you need to figure out the ID, the MTO ID, and the ETag of the shipment you'll be updating. You can accomplish this by using the `fetch-mtos` sub-command. You must also have data to pass in the form of a JSON file. Data must have at least the ID and MTO ID. Additionally, any field you are attempting to update should be part of this data. For example:
 
-```json
-{
-  "id": "df2725cf-ee88-4fe5-90e7-a693b551dd3a",
-  "moveTaskOrderID": "5d4b25bb-eb04-4c03-9a81-ee0398cb7791",
-  "actualPickupDate": "2020-03-25"
-}
-```
 
-1. Run this command:
 
+## Command: `update-mto-shipment`
+* Updates an existing mto shipment
+  * PUT `/move-task-orders/{moveTaskOrderID}/mto-shipments/{mtoShipmentID}`
+
+### Usage
+In your shell, run:
     ```sh
     go run ./cmd/prime-api-client --insecure update-mto-shipment --etag {ETAG} --filename {PATH TO FILE} | jq
     ```
 
-2. If successful you should receive a response similar to:
-
+Sample Output:
     ```json
          {
             "actualPickupDate": "2020-03-25",
@@ -134,6 +138,18 @@ Before updating a shipment, you need to figure out the ID, the MTO ID, and the E
              ...
           }
     ```
+
+### Required Data #TODO - Refactor
+Before updating a shipment, you need to figure out the ID, the MTO ID, and the ETag of the shipment you'll be updating. You can accomplish this by using the `fetch-mtos` sub-command. You must also have data to pass in the form of a JSON file. Data must have at least the ID and MTO ID. Additionally, any field you are attempting to update should be part of this data. For example:
+
+```json
+{
+  "id": "df2725cf-ee88-4fe5-90e7-a693b551dd3a",
+  "moveTaskOrderID": "5d4b25bb-eb04-4c03-9a81-ee0398cb7791",
+  "actualPickupDate": "2020-03-25"
+}
+```
+
 
 ## Testing Prime API: Create MTO Service Item
 
