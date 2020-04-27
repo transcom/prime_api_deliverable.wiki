@@ -7,21 +7,59 @@ You've successfully run the [Prime Docker](https://github.com/transcom/prime_api
 * Compile `prime-api-client` binary
 
 ```bash
-$ rm -f bin/prime-api-client
-$ make bin/prime-api-client
+rm -f bin/prime-api-client
+make bin/prime-api-client
+```
+* To test, run `prime-api-client` in your shell. You'll see the available commands and optional flags:
+
+```bash
+Prime API client
+
+Usage:
+  prime-api-client [command]
+
+Available Commands:
+  completion                            Generates bash completion scripts
+  create-mto-service-item               Create mto service item
+  create-payment-request                Create payment request
+  fetch-mtos                            fetch mtos
+  help                                  Help about any command
+  support-get-mto                       Get an individual mto
+  support-make-mto-available-to-prime   Make mto available to prime
+  support-update-payment-request-status Update payment request status for prime
+  update-mto-shipment                   update mto shipment
+
+Flags:
+      --cac                   Use a CAC for authentication
+      --certlabel string      Smart card: label of the public cert (default "Certificate for PIV Authentication")
+      --certpath string       Path to the public cert (default "./config/tls/devlocal-mtls.cer")
+  -v, --debug-logging         log messages at the debug level.
+  -h, --help                  help for prime-api-client
+      --hostname string       The hostname to connect to (default "primelocal")
+      --insecure              Skip TLS verification and validation
+      --keylabel string       Smart card: label of the private key (default "PIV AUTH key")
+      --keypath string        Path to the private key (default "./config/tls/devlocal-mtls.key")
+      --pkcs11module string   Smart card: Path to the PKCS11 module to use (default "/usr/local/lib/pkcs11/opensc-pkcs11.so")
+      --port int              The port to connect to (default 9443)
+      --tokenlabel string     Smart card: name of the token to use
+
+Use "prime-api-client [command] --help" for more information about a command.
+
+
 ```
 
 
-## Sub-commands
+## Commands
 
-- `fetch-mtos`
-  * Fetches all the move task orders
-- `update-mto-shipment` 
-  * Updates an mto shipment with the data passed in
-- `create-mto-service-item` 
-  * Creates a new mto service item for a shipment
+| Commands | API Endpoint| Description|
+| ------------- | ------------- | ------------- |
+| `fetch-mtos` | `GET /move-task-orders` | Fetches all the move task orders |
+| `update-mto-shipment`| `PUT /move-task-orders/{moveTaskOrderID}/mto-shipments/{mtoShipmentID}` | Updates an mto shipment |
+| `create-mto-service-item` | `POST /move-task-orders/{moveTaskOrderID}/mto-shipments/{mtoShipmentID}/mto-service-items` | Creates a new mto service item for a shipment |
+| `create-payment-request` | `POST /payment-requests` | Creates a new payment request |
 
-For more details on the endpoints targeted with these commands, view the [API Endpoints documentation](#api-endpoints).
+
+For additional details on the endpoints, view the [API Endpoints documentation](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints).
 
 ## Testing Prime API: Fetch MTOS
 
