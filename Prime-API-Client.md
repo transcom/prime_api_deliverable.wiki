@@ -80,7 +80,7 @@ In your shell, run:
 
 Sample output:
 
-    ```json
+```json
     [
       {
         "createdAt": "2020-01-22",
@@ -96,7 +96,7 @@ Sample output:
       },
       {...},
     ]
-    ```
+```
 
 ### Flags
   `--insecure` - Skips TLS verification if you do not have a CAC
@@ -109,9 +109,10 @@ Sample output:
 
 ### Usage
 In your shell, run:
-    ```bash
+
+```bash
     prime-api-client --insecure update-mto-shipment --etag {ETAG} --filename {PATH TO FILE} | jq
-    ```
+```
 
 Sample Output:
 
