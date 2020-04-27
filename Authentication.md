@@ -1,5 +1,3 @@
-## Introduction
-
 ## Mutual TLS
 When making web requests from a client (i.e. a web browser), it is extremely common for a client to verify that the server they are talking to is in fact the correct server. This is done by requesting a certificate from the server, and asking a Certificate Authority if that certificate is valid.
 
