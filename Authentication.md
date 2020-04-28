@@ -3,31 +3,33 @@ When making web requests from a client (i.e. a web browser), it is extremely com
 
 In some cases, it's preferable to perform this verification for not only the server, but the client as well. This is called Mutual TLS authentication, and requires the client to send a valid, signed certificate to the server with each request.
 
-In order to interact with the Milmove API, you'll need to configure your API client to send a signed certificate for authentication in each request. Instructions to configure Postman are [here](#set-up-postman-for-mutual-tls).
+In order to interact with the MilMove API, you'll need to configure your API client to send a signed certificate for authentication in each request. Instructions to configure Postman are [here](#set-up-postman-for-mutual-tls).
 
 ## Local Setup
 * #TODO: Make sure they have or know how to generate certificates for their dev environments.
 
 
 ## Set Up Postman for Mutual TLS
-If you are planning to use [Postman](https://www.getpostman.com/) for testing the api you will need to make the following changes to support Mutual TLS.
+If you are planning to use [Postman](https://www.getpostman.com/) for testing the API you will need to make the following changes to support Mutual TLS.
 
 ### General Postman Settings
 
-Open the general settings panel by clicking the wrench icon in the upper left corner
+* Open the **Settings** panel
+  * Click the wrench icon in the upper right corner > click **Settings**.
 
 ![Postman Settings Menu Upper Right Corner](https://github.com/transcom/prime_api_deliverable/blob/master/images/postman_settings_menu.png)
 
-Under the _General_ tab turn off **SSL certificate verification**
+* Click on the **General** tab
+* Toggle the switch for **SSL certificate verification** to **off**.
 
-![Postman SSL certification verification switch](https://github.com/transcom/prime_api_deliverable/blob/masterimages/postman_ssl_verification.png)
+![Postman SSL certification verification switch](https://github.com/transcom/prime_api_deliverable/blob/master/images/postman_ssl_verification.png)
 
-Switch to the **Certificates** tab and add the development certificate with the following settings:
-
-* **Host** `primelocal`
-* **Port** `9443`
-* **CRT File** `config/tls/devlocal-mtls.cer`
-* **KEY File** `config/tls/devlocal-mtls.key`
+* Click on the **Certificates** tab
+* Add the development certificate with the following settings:
+  * **Host** `primelocal`
+  * **Port** `9443`
+  * **CRT File** `config/tls/devlocal-mtls.cer`
+  * **KEY File** `config/tls/devlocal-mtls.key`
 
 ![Postman client cert settings](https://github.com/transcom/prime_api_deliverable/blob/master/images/postman_client_cert.png)
 
