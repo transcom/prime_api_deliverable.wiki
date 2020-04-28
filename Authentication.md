@@ -8,8 +8,6 @@ In order to interact with the Milmove API, you'll need to configure your API cli
 ## Local Setup
 * #TODO: Make sure they have or know how to generate certificates for their dev environments.
 
-## Staging
-* #TODO: How does this work for staging?
 
 ## Set Up Postman for Mutual TLS
 If you are planning to use [Postman](https://www.getpostman.com/) for testing the api you will need to make the following changes to support Mutual TLS.
