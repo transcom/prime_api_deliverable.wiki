@@ -18,7 +18,7 @@ If you are planning to use [Postman](https://www.getpostman.com/) for testing th
 
 Open the general settings panel by clicking the wrench icon in the upper left corner
 
-![Postman Settings Menu Upper Right Corner](images/postman_settings_menu.png)
+![Postman Settings Menu Upper Right Corner](./images/postman_settings_menu.png)
 
 Under the _General_ tab turn off **SSL certificate verification**
 
