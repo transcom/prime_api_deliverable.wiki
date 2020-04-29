@@ -40,9 +40,9 @@ For this example, let's make a GET request to the `/move-task-orders` endpoint, 
 
 ## Example: PUT
 
-For this example, let's make a PUT request to update an MTO shipment.
+For this example, let's make a PUT request to the `/mto-shipments` endpoint to update an existing MTO shipment.
 
-* Looking at the [generated API docs](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints#documentation-using-redoc), we can see the following data is required:
+* Looking at the [generated API docs](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints#documentation-using-redoc) for `PUT /mto-shipment`, we can see the following data is required to make our request:
   * Path Params: 
     * `moveTaskOrderID`
     * `mtoShipmentID`
@@ -50,8 +50,9 @@ For this example, let's make a PUT request to update an MTO shipment.
     * `If-Match`
       * Note: This is listed in the JSON response as `eTag`
 
-* Fetch this data by using the `GET /move-task-order` endpoint.
-  * Find the shipment you'd like to update, and copy the required data to use in your PUT request.
+* Fetch this existing data by using the [`GET /move-task-order` endpoint](https://github.com/transcom/prime_api_deliverable/wiki/Using-Postman#example-get).
+  * In the JSON response, find the shipment object you'd like to update. 
+  * Copy the required data to use in your PUT request.
  
 * In Postman, select your [Prime Local Environment](https://github.com/transcom/prime_api_deliverable/wiki/Authentication#set-up-postman-for-mutual-tls) from the dropdown menu in the top right corner.
 * In the left sidebar, click on the `move.mil API` collection folder > `move-task-orders` > `{move Task Order ID}` > `mto-shipments` folder.
