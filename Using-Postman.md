@@ -10,7 +10,7 @@ This page contains resources to help you set up your environment correctly, plus
 * Make sure you have the server running via `make run_prime_docker`. For more setup help, check out [Getting Started](https://github.com/transcom/prime_api_deliverable/wiki/Getting-Started).
 
 ## Import YAML
-You can simplify your setup process by importing the `swagger/prime.yaml` file in your `transcom/mymove` directory.
+You can simplify your setup process by importing the `swagger/prime.yaml` file, located in the `transcom/mymove` directory.
 
 * In the Postman app, click the **Import** button in the top left corner.
 * Under the **Import File** tab, click **Choose Files.**
@@ -20,23 +20,22 @@ You can simplify your setup process by importing the `swagger/prime.yaml` file i
 ## Example: GET
 For this example, let's make a GET request to the `/move-task-orders` endpoint, which will return all move task orders.
 
-Looking at the generated docs, we can see there are no required params or headers.
-
+* Looking at the [generated API docs](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints#documentation-using-redoc), we can see there are no required params or headers.
 * In Postman, select your [Prime Local Environment](https://github.com/transcom/prime_api_deliverable/wiki/Authentication#set-up-postman-for-mutual-tls) from the dropdown menu in the top right corner.
-
 * In the left sidebar, click on the `move.mil API` collection folder > `move-task-orders` folder.
 * Click `GET  Gets all move task orders` to open the request window.
 
-![Choose endpoint from left sidebar]()
-
+<img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman-get-step-1.jpg" width="75%" alt="Choose endpoint from left sidebar">
+  
 * Since there are no required params or headers, click the Send button.
+  
+<img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman-get-step-2.jpg" width="75%" alt="Send request to Prime API">
 
-![Send request to Prime API]()
 
 
 * Successful output will look similar to below:
 
-![200 OK from GET move-task-orders]()
+<img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman-get-step-3.jpg" width="75%" alt="200 OK from GET move-task-orders">
 
 
 ## Example: PATCH
