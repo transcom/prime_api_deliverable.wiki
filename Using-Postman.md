@@ -68,7 +68,7 @@ For this example, let's make a PUT request to update an MTO shipment.
 
 * Select the Body tab, and paste in an object containing the required params and the attributes you want to update. For example:
 
- ```json
+ ```
   {
     "eTag": "<eTag value>",
     "moveTaskOrderID": "<uuid>",
