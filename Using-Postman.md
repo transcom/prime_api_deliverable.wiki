@@ -7,11 +7,36 @@ This page contains resources to help you set up your environment correctly, plus
 * Download the [Postman app](https://www.postman.com/downloads/)
 * [Configure Postman for mutual TLS](https://github.com/transcom/prime_api_deliverable/wiki/Authentication#set-up-postman-for-mutual-tls)
 * Generate and view the [API Endpoints docs](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints#documentation-using-redoc) for reference
+* Make sure you have the server running via `make run_prime_docker`. For more setup help, check out [Getting Started](https://github.com/transcom/prime_api_deliverable/wiki/Getting-Started).
+
+## Import YAML
+You can simplify your setup process by importing the `swagger/prime.yaml` file in your `transcom/mymove` directory.
+
+* In the Postman app, click the **Import** button in the top left corner.
+* Under the **Import File** tab, click **Choose Files.**
+* Navigate to the `mymove/swagger` directory, select `prime.yaml`, and click **Open**.
+* Click **Next** to create a collection of the Prime API endpoints.
 
 ## Example: GET
 For this example, let's make a GET request to the `/move-task-orders` endpoint, which will return all move task orders.
 
-Looking at the generated docs, we can see there are no required params and no eTag required.
+Looking at the generated docs, we can see there are no required params or headers.
+
+* In Postman, select your [Prime Local Environment](https://github.com/transcom/prime_api_deliverable/wiki/Authentication#set-up-postman-for-mutual-tls) from the dropdown menu in the top right corner.
+
+* In the left sidebar, click on the `move.mil API` collection folder > `move-task-orders` folder.
+* Click `GET  Gets all move task orders` to open the request window.
+
+![Choose endpoint from left sidebar]()
+
+* Since there are no required params or headers, click the Send button.
+
+![Send request to Prime API]()
+
+
+* Successful output will look similar to below:
+
+![200 OK from GET move-task-orders]()
 
 
 ## Example: PATCH
