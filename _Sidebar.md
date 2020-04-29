@@ -2,6 +2,7 @@
 * [Getting Started](https://github.com/transcom/prime_api_deliverable/wiki/Getting-Started)
   * [Install Dependencies](https://github.com/transcom/prime_api_deliverable/wiki/Getting-Started#install-dependencies)
   * [Checkout Project](https://github.com/transcom/prime_api_deliverable/wiki/Getting-Started#checkout-project)
+  * [Local Environment Variables](https://github.com/transcom/prime_api_deliverable/wiki/Getting-Started#local-env-variables)
   * [Prime Docker](https://github.com/transcom/prime_api_deliverable/wiki/Getting-Started#run-prime-docker)
   * [First API Call](https://github.com/transcom/prime_api_deliverable/wiki/Getting-Started#run-prime-api-client)
 * [Authentication](https://github.com/transcom/prime_api_deliverable/wiki/Authentication)
