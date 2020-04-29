@@ -35,22 +35,26 @@ If you are planning to use [Postman](https://www.getpostman.com/) for testing th
 
 ### Postman Environment settings
 
-You will need to configure the base url for development or other environment you plan to connect to. Click on the gear icon near the environment pull down in the upper right of the application.
+You'll need to configure the base url for your environment.
+
+* Click on the **gear icon** in the right-hand corner near the top of the window. 
+  * It's located below the environment dropdown menu in the upper right of the application.
 
 ![Postman open environment dialog](https://github.com/transcom/prime_api_deliverable/blob/master/images/postman_environment.png)
 
-This will open the _Manage Environments_ dialog. Select **Add** in the lower right corner
+* This will open the _Manage Environments_ dialog. Select **Add** in the lower right corner.
 
 ![Postman environment dialog](https://github.com/transcom/prime_api_deliverable/blob/master/images/postman_manage_environment_dialog.png)
 
-Fill in the following details in the add new dialog and click **Add**
-
-* **Variable** `baseUrl`
-* **Initial Value** `https://primelocal:9443/prime/v1`
-* **Current Value** `https://primelocal:9443/prime/v1`
+* For **Environment Name**, use something recognizable such as "Prime API Development".
+* Fill in the following values in the table provided:
+  * **Variable** `baseUrl`
+  * **Initial Value** `https://primelocal:9443/prime/v1`
+  * **Current Value** `https://primelocal:9443/prime/v1`
+* Click **Add**. Close the modal dialog.
 
 ![Postman environment add dialog](https://github.com/transcom/prime_api_deliverable/blob/master/images/postman_manage_environment_add.png)
 
-Once you have added this environment and closed the dialog select the new environment from the pull down.
+* Select the new environment from the environment dropdown menu in the top right corner of the application.
 
 ![Postman select environment](https://github.com/transcom/prime_api_deliverable/blob/master/images/postman_set_environment.png)
