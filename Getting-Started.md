@@ -85,7 +85,16 @@ cd mymove
 * Copy `.envrc.local.template` to `.envrc.local` if you do not already have `.envrc.local`.
   * `cp .envrc.local.template .envrc.local`
 
-* #TODO: Explain which variables need to be manually replaced, if any.
+* In order for the server to run, we need to create a value for the `LOGIN_GOV_SECRET_KEY` environment variable which is a PEM encoded PKCS8
+  * Run `openssl pkcs8 -topk8 -inform pem -in private.txt -outform PEM -nocrypt -out private8.txt` which creates a `private8.txt` file in your current directory
+  * Copy the value inside the created file and assign it to the `LOGIN_GOV_SECRET_KEY` located in the `.envrc.local`. It would look something like:
+```
+LOGIN_GOV_SECRET_KEY=$(cat <<EOM
+{contents from private8.txt}
+EOM
+)
+```
+* Re-run `direnv allow` to make use of the environment variables we copied over from `.envrc.local.template`
 
 * Modify `/etc/hosts` to include the `prime`, `office`, and `milmove` hosts.
 ```
