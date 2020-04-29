@@ -143,7 +143,7 @@ Sample Output:
 ```
 
 ### Required Data (#TODO - Refactor)
-Before updating a shipment, you need to figure out the ID, the MTO ID, and the ETag of the shipment you'll be updating. You can accomplish this by using the `fetch-mtos` sub-command. You must also have data to pass in the form of a JSON file. Data must have at least the ID of the MTO Shipment being updated. Additionally, any field you are attempting to update should be part of this data. For example:
+Before updating a shipment, you need to figure out the ID and the eTag of the shipment you'll be updating. You can accomplish this by using the `fetch-mtos` sub-command. You must also have data to pass in the form of a JSON file. Data must have at least the ID of the MTO Shipment being updated. Additionally, any field you are attempting to update should be part of this data. For example:
 
 ```json
 {
