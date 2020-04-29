@@ -42,9 +42,8 @@ For this example, let's make a GET request to the `/move-task-orders` endpoint, 
 
 For this example, let's make a PUT request to the `/mto-shipments` endpoint to update an existing MTO shipment.
 
-* Looking at the [generated API docs](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints#documentation-using-redoc) for `PUT /mto-shipment`, we can see the following data is required to make our request:
+* Looking at the [generated API docs](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints#documentation-using-redoc) for `PUT /mto-shipments`, we can see the following data is required to make our request:
   * Path Params: 
-    * `moveTaskOrderID`
     * `mtoShipmentID`
   * Header Params:
     * `If-Match`
@@ -62,7 +61,7 @@ For this example, let's make a PUT request to the `/mto-shipments` endpoint to u
 
 <img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman-put-step-1.jpg" width="75%" alt="Select endpoint to update MTO shipment"/>
 
-* Select the **Params** tab, and paste in the `moveTaskOrderID` and `mtoShipmentID` values.
+* Select the **Params** tab, and paste in the `mtoShipmentID` value.
 
 <img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman-put-step-2.jpg" width="75%" alt="Add the required parameters"/>
 
@@ -75,7 +74,6 @@ For this example, let's make a PUT request to the `/mto-shipments` endpoint to u
  ```
   {
     "eTag": "<eTag value>",
-    "moveTaskOrderID": "<uuid>",
     "id": "<uuid>", // this is the mtoShipmentID    
     "firstAvailableDeliveryDate": "YYYY-MM-DD"
   }
