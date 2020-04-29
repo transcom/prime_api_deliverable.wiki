@@ -10,7 +10,7 @@ If you have not already checked out the `transcom/mymove` repo, follow the instr
 ## Documentation Using ReDoc
 
 * Install redoc-cli
-  * `yarn install redoc-cli`
+  * `yarn add redoc-cli`
   * If you use `npx`, skip to the next step.
 * Generate docs
   * `redoc-cli serve mymove/swagger/prime.yaml`
