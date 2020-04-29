@@ -47,14 +47,14 @@ If you are planning to use [Postman](https://www.getpostman.com/) for testing th
 
 ### Postman Environment settings
 
-You'll need to configure the base url for your environment.
+You'll need to configure the **base url** for your environment.
 
 * Click on the **gear icon** in the right-hand corner near the top of the window. 
   * It's located below the environment dropdown menu in the upper right of the application.
 
 ![Postman open environment dialog](https://github.com/transcom/prime_api_deliverable/blob/master/images/postman_environment.png)
 
-* This will open the _Manage Environments_ dialog. Select **Add** in the lower right corner.
+* This will open the **Manage Environments** modal. Click **Add** in the lower right corner.
 
 ![Postman environment dialog](https://github.com/transcom/prime_api_deliverable/blob/master/images/postman_manage_environment_dialog.png)
 
