@@ -21,6 +21,6 @@ If you have not already checked out the `transcom/mymove` repo, follow the instr
 
 * If successful, you should see the API endpoints documentation (copy may be different from screenshot):
 
-  * #TODO: upload screenshot
+ ![Generated API Docs](https://github.com/transcom/prime_api_deliverable/blob/master/images/api-docs.png)
 
 
