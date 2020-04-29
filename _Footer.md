@@ -1,1 +1,0 @@
-**Related Section**: [Getting Started](https://github.com/transcom/prime_api_deliverable/wiki/Getting-Started)
