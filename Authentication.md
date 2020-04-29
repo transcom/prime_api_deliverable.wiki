@@ -5,10 +5,6 @@ In some cases, it's preferable to perform this verification for not only the ser
 
 In order to interact with the MilMove API, you'll need to configure your API client to send a signed certificate for authentication in each request. Instructions to configure Postman are [here](#set-up-postman-for-mutual-tls).
 
-## Local Setup
-* #TODO: Make sure they have or know how to generate certificates for their dev environments.
-
-
 ## Set Up Postman for Mutual TLS
 If you are planning to use [Postman](https://www.getpostman.com/) for testing the API you will need to make the following changes to support Mutual TLS.
 
