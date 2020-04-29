@@ -1,4 +1,3 @@
-## Commonly used terms
 
 | **Term** | **Definition** |
 | ----- | ----------|
