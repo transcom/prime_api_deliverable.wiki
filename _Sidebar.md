@@ -6,7 +6,6 @@
   * [First API Call](https://github.com/transcom/prime_api_deliverable/wiki/Getting-Started#run-prime-api-client)
 * [Authentication](https://github.com/transcom/prime_api_deliverable/wiki/Authentication)
   * [Mutual TLS](https://github.com/transcom/prime_api_deliverable/wiki/Authentication#mutual-tls)
-  * [Local Setup](https://github.com/transcom/prime_api_deliverable/wiki/Authentication#local-setup)
   * [Using Postman + mTLS](https://github.com/transcom/prime_api_deliverable/wiki/Authentication#set-up-postman-for-mutual-tls)
 * [API Endpoints](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints)
   * [About](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints#about)
