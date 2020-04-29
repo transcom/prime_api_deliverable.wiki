@@ -44,10 +44,10 @@ For this example, let's make a PUT request to update an MTO shipment.
 
 * Looking at the [generated API docs](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints#documentation-using-redoc), we can see the following data is required:
   * Path Params: 
-    * moveTaskOrderID
-    * mtoShipmentID
+    * `moveTaskOrderID`
+    * `mtoShipmentID`
   * Header Params:
-    * If-Match
+    * `If-Match`
       * Note: This is listed in the JSON response as `eTag`
 
 * Fetch this data by using the `GET /move-task-order` endpoint.
@@ -57,8 +57,15 @@ For this example, let's make a PUT request to update an MTO shipment.
 * In the left sidebar, click on the `move.mil API` collection folder > `move-task-orders` > `{move Task Order ID}` > `mto-shipments` folder.
 * Click `PUT Updates mto shipment` to open the request window.
 
-* Select the Params tab, and paste in the `moveTaskOrderID` and `mtoShipmentID` values.
+* Select the **Params** tab, and paste in the `moveTaskOrderID` and `mtoShipmentID` values.
+
+<img src="" width="75%" alt="">
+
+
 * Select the Headers tab, and paste the `eTag` as the value for `If-Match`.
+
+<img src="" width="75%" alt="">
+
 * Select the Body tab, and paste in an object containing the required params and the attributes you want to update. For example:
 
  ```json
@@ -70,7 +77,11 @@ For this example, let's make a PUT request to update an MTO shipment.
   }
 ```
 
+<img src="" width="75%" alt="">
+
+
 * Click the Send button.
 
 * Successful output will look similar to the following:
 
+<img src="" width="75%" alt="">
