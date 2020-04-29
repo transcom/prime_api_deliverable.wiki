@@ -27,7 +27,7 @@ For this example, let's make a GET request to the `/move-task-orders` endpoint, 
 
 <img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman-get-step-1.jpg" width="75%" alt="Choose endpoint from left sidebar">
   
-* Since there are no required params or headers, click the Send button.
+* Since there are no required params or headers, click the **Send** button.
   
 <img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman-get-step-2.jpg" width="75%" alt="Send request to Prime API">
 
