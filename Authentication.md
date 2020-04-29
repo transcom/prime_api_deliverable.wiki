@@ -12,17 +12,26 @@ In order to interact with the MilMove API, you'll need to configure your API cli
 ## Set Up Postman for Mutual TLS
 If you are planning to use [Postman](https://www.getpostman.com/) for testing the API you will need to make the following changes to support Mutual TLS.
 
+* [General Postman Settings](#general-postman-settings)
+* [Postman Environment Settings](#postman-environment-settings)
+
+
+
 ### General Postman Settings
 
 * Open the **Settings** panel
   * Click the wrench icon in the upper right corner > click **Settings**.
 
+
 ![Postman Settings Menu Upper Right Corner](https://github.com/transcom/prime_api_deliverable/blob/master/images/postman_settings_menu.png)
+
 
 * Click on the **General** tab
 * Toggle the switch for **SSL certificate verification** to **off**.
 
+
 ![Postman SSL certification verification switch](https://github.com/transcom/prime_api_deliverable/blob/master/images/postman_ssl_verification.png)
+
 
 * Click on the **Certificates** tab
 * Add the development certificate with the following settings:
@@ -31,7 +40,10 @@ If you are planning to use [Postman](https://www.getpostman.com/) for testing th
   * **CRT File** `config/tls/devlocal-mtls.cer`
   * **KEY File** `config/tls/devlocal-mtls.key`
 
+
 ![Postman client cert settings](https://github.com/transcom/prime_api_deliverable/blob/master/images/postman_client_cert.png)
+
+
 
 ### Postman Environment settings
 
