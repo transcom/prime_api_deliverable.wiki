@@ -1,1 +1,1 @@
-Photo tk
+![Prime API Sequence Diagram](https://github.com/transcom/prime_api_deliverable/blob/master/images/sequence-diagram.png)
