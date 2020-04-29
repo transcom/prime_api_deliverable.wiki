@@ -1,5 +1,7 @@
 The Prime API Client, or `prime-api-client`, is a command-line tool for making calls to the Prime API. This section details how to use the client to make API calls locally.
 
+Please note that you may generate a starter API client in many mainstream languages. To do so, visit the [Swagger editor website](https://editor.swagger.io/), paste the contents of `transcom/mymove/swagger/prime.yaml` in the editor, and click on `Generate Client`.
+
 
 ## Requirements
 You've successfully run the [Prime Docker](https://github.com/transcom/prime_api_deliverable/wiki/Getting-Started#run-prime-docker) via `make run_prime_docker`.
