@@ -1,6 +1,6 @@
 Postman is a free API development environment you can [download here](https://www.postman.com/downloads/). It's another useful tool for testing the Prime API, in addition to the [Prime API Client](https://github.com/transcom/prime_api_deliverable/wiki/Prime-API-Client).
 
-This page contains resources to help you set up your environment correctly, plus examples of successful GET and PATCH calls to the Prime API.
+This page contains resources to help you set up your environment correctly, plus examples of successful GET and PUT calls to the Prime API.
 
 ## Requirements
 
@@ -38,4 +38,39 @@ For this example, let's make a GET request to the `/move-task-orders` endpoint, 
 <img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman-get-step-3.jpg" width="75%" alt="200 OK from GET move-task-orders">
 
 
-## Example: PATCH
+## Example: PUT
+
+For this example, let's make a PUT request to update an MTO shipment.
+
+* Looking at the [generated API docs](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints#documentation-using-redoc), we can see the following data is required:
+  * Path Params: 
+    * moveTaskOrderID
+    * mtoShipmentID
+  * Header Params:
+    * If-Match
+      * Note: This is listed in the JSON response as `eTag`
+
+* Fetch this data by using the `GET /move-task-order` endpoint.
+  * Find the shipment you'd like to update, and copy the required data to use in your PUT request.
+ 
+* In Postman, select your [Prime Local Environment](https://github.com/transcom/prime_api_deliverable/wiki/Authentication#set-up-postman-for-mutual-tls) from the dropdown menu in the top right corner.
+* In the left sidebar, click on the `move.mil API` collection folder > `move-task-orders` > `{move Task Order ID}` > `mto-shipments` folder.
+* Click `PUT Updates mto shipment` to open the request window.
+
+* Select the Params tab, and paste in the `moveTaskOrderID` and `mtoShipmentID` values.
+* Select the Headers tab, and paste the `eTag` as the value for `If-Match`.
+* Select the Body tab, and paste in an object containing the required params and the attributes you want to update. For example:
+
+ ```json
+  {
+    "eTag": "<eTag value>",
+    "moveTaskOrderID": "<uuid>",
+    "id": "<uuid>", // this is the mtoShipmentID    
+    "firstAvailableDeliveryDate": "YYYY-MM-DD"
+  }
+```
+
+* Click the Send button.
+
+* Successful output will look similar to the following:
+
