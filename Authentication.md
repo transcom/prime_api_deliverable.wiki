@@ -23,14 +23,14 @@ If you are planning to use [Postman](https://www.getpostman.com/) for testing th
   * Click the wrench icon in the upper right corner > click **Settings**.
 
 
-![Postman Settings Menu Upper Right Corner](https://github.com/transcom/prime_api_deliverable/blob/master/images/postman_settings_menu.png)
+<img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman_settings_menu.png" width="75%" alt="Postman Settings Menu Upper Right Corner">
 
 
 * Click on the **General** tab
 * Toggle the switch for **SSL certificate verification** to **off**.
 
 
-![Postman SSL certification verification switch](https://github.com/transcom/prime_api_deliverable/blob/master/images/postman_ssl_verification.png)
+<img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman_ssl_verification.png" width="75%" alt="Postman SSL certification verification switch">
 
 
 * Click on the **Certificates** tab
@@ -41,7 +41,7 @@ If you are planning to use [Postman](https://www.getpostman.com/) for testing th
   * **KEY File** `config/tls/devlocal-mtls.key`
 
 
-![Postman client cert settings](https://github.com/transcom/prime_api_deliverable/blob/master/images/postman_client_cert.png)
+<img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman_client_cert.png" width="75%" alt="Postman client cert settings">
 
 
 
@@ -56,7 +56,8 @@ You'll need to configure the **base url** for your environment.
 
 * This will open the **Manage Environments** modal. Click **Add** in the lower right corner.
 
-![Postman environment dialog](https://github.com/transcom/prime_api_deliverable/blob/master/images/postman_manage_environment_dialog.png)
+<img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman_manage_environment_dialog.png" width="50%" alt="Postman environment dialog">
+
 
 * For **Environment Name**, use something recognizable such as "Prime API Development".
 * Fill in the following values in the table provided:
@@ -65,8 +66,8 @@ You'll need to configure the **base url** for your environment.
   * **Current Value** `https://primelocal:9443/prime/v1`
 * Click **Add**. Close the modal dialog.
 
-![Postman environment add dialog](https://github.com/transcom/prime_api_deliverable/blob/master/images/postman_manage_environment_add.png)
+<img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman_manage_environment_add.png" width="50%" alt="Postman environment add dialog">
 
 * Select the new environment from the environment dropdown menu in the top right corner of the application.
 
-![Postman select environment](https://github.com/transcom/prime_api_deliverable/blob/master/images/postman_set_environment.png)
+
