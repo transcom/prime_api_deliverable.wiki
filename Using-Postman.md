@@ -53,19 +53,22 @@ For this example, let's make a PUT request to the `/mto-shipments` endpoint to u
 * Fetch this existing data by using the [`GET /move-task-order` endpoint](https://github.com/transcom/prime_api_deliverable/wiki/Using-Postman#example-get).
   * In the JSON response, find the shipment object you'd like to update. 
   * Copy the required data to use in your PUT request.
+
+<img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman-get-shipment-info.jpg" width="75%" alt="MTO Shipment JSON Response">
  
 * In Postman, select your [Prime Local Environment](https://github.com/transcom/prime_api_deliverable/wiki/Authentication#set-up-postman-for-mutual-tls) from the dropdown menu in the top right corner.
 * In the left sidebar, click on the `move.mil API` collection folder > `move-task-orders` > `{move Task Order ID}` > `mto-shipments` folder.
 * Click `PUT Updates mto shipment` to open the request window.
 
+<img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman-put-step-1.jpg" width="75%" alt="Select endpoint to update MTO shipment">
+
 * Select the **Params** tab, and paste in the `moveTaskOrderID` and `mtoShipmentID` values.
 
-<img src="" width="75%" alt="">
-
+<img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman-put-step-2.jpg" width="75%" alt="Add the required parameters">
 
 * Select the Headers tab, and paste the `eTag` as the value for `If-Match`.
 
-<img src="" width="75%" alt="">
+<img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman-put-etag-header.jpg" width="75%" alt="Add the If-Match header">
 
 * Select the Body tab, and paste in an object containing the required params and the attributes you want to update. For example:
 
@@ -78,11 +81,10 @@ For this example, let's make a PUT request to the `/mto-shipments` endpoint to u
   }
 ```
 
-<img src="" width="75%" alt="">
+<img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman-put-body.jpg" width="75%" alt="">
 
 
 * Click the Send button.
-
 * Successful output will look similar to the following:
 
-<img src="" width="75%" alt="">
+<img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman-put-updated.jpg" width="75%" alt="">
