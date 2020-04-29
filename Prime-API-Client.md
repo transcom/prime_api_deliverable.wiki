@@ -58,7 +58,7 @@ The tool uses the jq library to process JSON on the command line, which was inst
 | Commands | API Endpoint| Description|
 | ------------- | ------------- | ------------- |
 | `fetch-mtos` | `GET /move-task-orders` | Fetches all the move task orders |
-| `update-mto-shipment`| `PUT /move-task-orders/{moveTaskOrderID}/mto-shipments/{mtoShipmentID}` | Updates an mto shipment |
+| `update-mto-shipment`| `PUT /mto-shipments/{mtoShipmentID}` | Updates an mto shipment |
 | `create-mto-service-item` | `POST /move-task-orders/{moveTaskOrderID}/mto-shipments/{mtoShipmentID}/mto-service-items` | Creates a new mto service item for a shipment |
 | `create-payment-request` | `POST /payment-requests` | Creates a new payment request |
 
@@ -105,7 +105,7 @@ Sample output:
 
 ## Command: `update-mto-shipment`
 * Updates an existing mto shipment
-  * `PUT /move-task-orders/{moveTaskOrderID}/mto-shipments/{mtoShipmentID}`
+  * `PUT /mto-shipments/{mtoShipmentID}`
 
 ### Usage
 In your shell, run:
@@ -143,15 +143,16 @@ Sample Output:
 ```
 
 ### Required Data (#TODO - Refactor)
-Before updating a shipment, you need to figure out the ID, the MTO ID, and the ETag of the shipment you'll be updating. You can accomplish this by using the `fetch-mtos` sub-command. You must also have data to pass in the form of a JSON file. Data must have at least the ID and MTO ID. Additionally, any field you are attempting to update should be part of this data. For example:
+Before updating a shipment, you need to figure out the ID, the MTO ID, and the ETag of the shipment you'll be updating. You can accomplish this by using the `fetch-mtos` sub-command. You must also have data to pass in the form of a JSON file. Data must have at least the ID of the MTO Shipment being updated. Additionally, any field you are attempting to update should be part of this data. For example:
 
 ```json
 {
   "id": "df2725cf-ee88-4fe5-90e7-a693b551dd3a",
-  "moveTaskOrderID": "5d4b25bb-eb04-4c03-9a81-ee0398cb7791",
   "actualPickupDate": "2020-03-25"
 }
 ```
+
+There are some fields that _cannot_ be updated using this endpoint. They should not be included in this JSON file. To see the list of fields that may be updated, please build and view the API documentation for this endpoint using [these instructions](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints).
 
 ### Flags
   * `--insecure` - Skips TLS verification if you do not have a CAC
