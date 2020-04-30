@@ -56,12 +56,16 @@ For this example, let's make a PUT request to the `/mto-shipments` endpoint to u
 <img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman-get-shipment-info.jpg" width="75%" alt="MTO Shipment JSON Response"/>
  
 * In Postman, select your [Prime Local Environment](https://github.com/transcom/prime_api_deliverable/wiki/Authentication#set-up-postman-for-mutual-tls) from the dropdown menu in the top right corner.
-* In the left sidebar, click on the `move.mil API` collection folder > `move-task-orders` > `{move Task Order ID}` > `mto-shipments` folder.
-* Click `PUT Updates mto shipment` to open the request window.
+* In the left sidebar, click on the `move.mil API` collection folder.
+* Click `PUT Updates MTO Shipment by ID` to open the request window.
+
+#TODO: update screenshot
 
 <img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman-put-step-1.jpg" width="75%" alt="Select endpoint to update MTO shipment"/>
 
 * Select the **Params** tab, and paste in the `mtoShipmentID` value.
+
+#TODO: update screenshot
 
 <img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman-put-step-2.jpg" width="75%" alt="Add the required parameters"/>
 
@@ -79,10 +83,14 @@ For this example, let's make a PUT request to the `/mto-shipments` endpoint to u
   }
 ```
 
+#TODO: update screenshot
+
 <img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman-put-body.jpg" width="75%" alt="Example of body data to send with PUT request"/>
 
 
 * Click the **Send** button.
 * Successful output will look similar to the following:
+
+#TODO: update screenshot
 
 <img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman-put-updated.jpg" width="75%" alt="Updated move task order shipment response"/>
