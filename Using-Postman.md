@@ -75,12 +75,12 @@ For this example, let's make a PUT request to the `/mto-shipments` endpoint to u
 
 * Select the Body tab, and paste in an object containing the required params and the attributes you want to update. For example:
 
- ```
-  {
-    "eTag": "<eTag value>",
-    "id": "<uuid>", // this is the mtoShipmentID    
-    "firstAvailableDeliveryDate": "YYYY-MM-DD"
-  }
+```
+{
+    "scheduledPickupDate": "YYYY-MM-DD",
+    "actualPickupDate": "YYYY-MM-DD",   
+    "firstAvailableDeliveryDate": "YYYY-MM-DD",
+}
 ```
 
 #TODO: update screenshot
