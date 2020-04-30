@@ -13,9 +13,9 @@ If you have not already checked out the `transcom/mymove` repo, follow the instr
   * `yarn add redoc-cli`
   * If you use `npx`, skip to the next step.
 * Generate docs
-  * `redoc-cli serve mymove/swagger/prime.yaml`
+  * `redoc-cli serve swagger/prime.yaml`
   * or use npx:
-    * `npx redoc-cli serve mymove/swagger/prime.yaml`
+    * `npx redoc-cli serve swagger/prime.yaml`
  
 * View docs at `http://localhost:8080`
 
