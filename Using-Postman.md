@@ -79,7 +79,7 @@ For this example, let's make a PUT request to the `/mto-shipments` endpoint to u
 {
     "scheduledPickupDate": "YYYY-MM-DD",
     "actualPickupDate": "YYYY-MM-DD",   
-    "firstAvailableDeliveryDate": "YYYY-MM-DD",
+    "firstAvailableDeliveryDate": "YYYY-MM-DD"
 }
 ```
 
