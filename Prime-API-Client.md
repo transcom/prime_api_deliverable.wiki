@@ -18,7 +18,7 @@ make bin/prime-api-client
 * To test, run `prime-api-client` in your shell. You'll see the available commands and optional flags:
 
 
-```bash
+```
 Prime API client
 
 Usage:
@@ -83,21 +83,21 @@ In your shell, run:
 Sample output:
 
 ```json
-    [
-      {
-        "createdAt": "2020-01-22",
-        "id": "5d4b25bb-eb04-4c03-9a81-ee0398cb7791",
-        "isAvailableToPrime": true,
-        "isCanceled": false,
-        "moveOrderID": "6fca843a-a87e-4752-b454-0fac67aa4981",
-        "mto_service_items": [{ ... }],
-        "mto_shipments": [{ ... }],
-        "payment_requests": [],
-        "reference_id": "1234-4321",
-        "updatedAt": "2020-01-22"
-      },
-      {...},
-    ]
+[
+  {
+    "createdAt": "2020-01-22",
+    "id": "5d4b25bb-eb04-4c03-9a81-ee0398cb7791",
+    "isAvailableToPrime": true,
+    "isCanceled": false,
+    "moveOrderID": "6fca843a-a87e-4752-b454-0fac67aa4981",
+    "mto_service_items": [{ ... }],
+    "mto_shipments": [{ ... }],
+    "payment_requests": [],
+    "reference_id": "1234-4321",
+    "updatedAt": "2020-01-22"
+  },
+  {...},
+]
 ```
 
 ### Flags
@@ -113,35 +113,35 @@ Sample output:
 In your shell, run:
 
 ```bash
-    prime-api-client --insecure update-mto-shipment --etag {ETAG} --filename {PATH TO FILE} | jq
+prime-api-client --insecure update-mto-shipment --etag {ETAG} --filename {PATH TO FILE} | jq
 ```
 
 Sample Output:
 
 ```json
-         {
-            "actualPickupDate": "2020-03-25",
-            "agents": [
-              {
-                "agentType": "RELEASING_AGENT",
-                "createdAt": "0001-01-01",
-                "email": "test@test.email.com",
-                "firstName": "Test",
-                "id": "b870fe0c-f2a1-4372-9d44-eaaf54a1b45d",
-                "lastName": "Agent",
-                "mtoShipmentID": "df2725cf-ee88-4fe5-90e7-a693b551dd3a",
-                "updatedAt": "0001-01-01"
-              },
-              {...}
-            ],
-            "createdAt": "2020-03-25T15:42:28.992Z",
-            "customerRemarks": "please treat gently",
-            "destinationAddress": {...},
-            "eTag": "MjAyMC0wMy0yNVQxNTo0MjoyOC45OTI1ODFa",
-            "id": "df2725cf-ee88-4fe5-90e7-a693b551dd3a",
-            "moveTaskOrderID": "5d4b25bb-eb04-4c03-9a81-ee0398cb7791",
-             ...
-          }
+{
+  "actualPickupDate": "2020-03-25",
+  "agents": [
+    {
+      "agentType": "RELEASING_AGENT",
+      "createdAt": "0001-01-01",
+      "email": "test@test.email.com",
+      "firstName": "Test",
+      "id": "b870fe0c-f2a1-4372-9d44-eaaf54a1b45d",
+      "lastName": "Agent",
+      "mtoShipmentID": "df2725cf-ee88-4fe5-90e7-a693b551dd3a",
+      "updatedAt": "0001-01-01"
+    },
+    {...}
+  ],
+  "createdAt": "2020-03-25T15:42:28.992Z",
+  "customerRemarks": "please treat gently",
+  "destinationAddress": {...},
+  "eTag": "MjAyMC0wMy0yNVQxNTo0MjoyOC45OTI1ODFa",
+  "id": "df2725cf-ee88-4fe5-90e7-a693b551dd3a",
+  "moveTaskOrderID": "5d4b25bb-eb04-4c03-9a81-ee0398cb7791",
+  ...
+}
 ```
 
 ### Required Data (#TODO - Refactor)
@@ -175,16 +175,16 @@ In your shell, run:
 Sample Output:
 
 ```json
-        {
-          "pickupPostalCode": "90802",
-          "reServiceCode": "DOFSIT",
-          "reason": "sometimes stuff happens",
-          "eTag": "MjAyMC0wMy0yNVQxNjowMTowMS41ODg0MTha",
-          "id": "10873d77-b617-40a3-a66d-3b8f4389ba5e",
-          "modelType": "MTOServiceItemDOFSIT",
-          "moveTaskOrderID": "5d4b25bb-eb04-4c03-9a81-ee0398cb7791",
-          "reServiceID": "998beda7-e390-4a83-b15e-578a24326937"
-        }
+{
+  "pickupPostalCode": "90802",
+  "reServiceCode": "DOFSIT",
+  "reason": "sometimes stuff happens",
+  "eTag": "MjAyMC0wMy0yNVQxNjowMTowMS41ODg0MTha",
+  "id": "10873d77-b617-40a3-a66d-3b8f4389ba5e",
+  "modelType": "MTOServiceItemDOFSIT",
+  "moveTaskOrderID": "5d4b25bb-eb04-4c03-9a81-ee0398cb7791",
+  "reServiceID": "998beda7-e390-4a83-b15e-578a24326937"
+}
  ```
 
 ### Required Data (#TODO - Refactor)
