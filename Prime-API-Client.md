@@ -33,7 +33,7 @@ Available Commands:
   support-get-mto                       Get an individual mto
   support-make-mto-available-to-prime   Make mto available to prime
   support-update-payment-request-status Update payment request status for prime
-  update-mto-shipment                   update mto shipment
+  update-mto-shipment                   Update MTO shipment
 
 Flags:
       --cac                   Use a CAC for authentication
