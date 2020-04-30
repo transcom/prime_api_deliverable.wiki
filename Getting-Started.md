@@ -23,6 +23,8 @@ Required Libraries:
   * **Note**: You'll be prompted to install Xcode Command Line Tools if you don't have them already.
 
 ### Go
+The backend server and [client tool](https://github.com/transcom/prime_api_deliverable/wiki/Prime-API-Client) are written in Golang. Please read through the steps even if you already use Go, since there are required changes to your PATH.
+
   * `brew install go`
   * **Notes**:
     * Current Go version:  go1.14 (released 2020/02/25)
@@ -47,6 +49,8 @@ Required Libraries:
   * For Windows, see Docker's installation instructions here: https://docs.docker.com/compose/install/
 
 ### direnv
+To ensure that the local environment variables are set up correctly, we use direnv to load them when you `cd` into the directory.
+
   * `brew install direnv`
   * For direnv to work properly, it needs to be hooked into the shell.
     * Once the hook is configured, restart your shell for direnv to be activated.
