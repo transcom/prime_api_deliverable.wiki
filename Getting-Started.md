@@ -18,6 +18,8 @@ Required Libraries:
 
 
 ### Homebrew
+Homebrew is the package manager we use to install the rest of the dependencies.
+
 * Use the following command to install Homebrew:
   * `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
   * **Note**: You'll be prompted to install Xcode Command Line Tools if you don't have them already.
@@ -37,6 +39,8 @@ The backend server and [client tool](https://github.com/transcom/prime_api_deliv
     * `source ~/.bash_profile`
     
 ### Docker
+We use Docker to automate much of the process of setting up your environment, creating databases, and running the server you need to access the Prime API.
+
 * Install the Docker desktop app
   * Download the desktop app: https://www.docker.com/products/docker-desktop
   * Once downloaded, install and run. 
@@ -44,7 +48,7 @@ The backend server and [client tool](https://github.com/transcom/prime_api_deliv
   * `brew cask install docker`
   * `open /Applications/Docker.app`
 
-### Docker Compose
+#### Docker Compose
   * The Mac OS desktop app already includes Compose
   * For Windows, see Docker's installation instructions here: https://docs.docker.com/compose/install/
 
@@ -70,9 +74,12 @@ Add the following line at the end of the ~/.zshrc file:
 
 
 ### jq
-  * `brew install jq`
+jq is a command-line JSON processor used with the [CLI Prime API Client](https://github.com/transcom/prime_api_deliverable/wiki/Prime-API-Client) tool.
+
+ * `brew install jq`
 
 ### yarn
+Yarn is a dependency manager used by the Dockerfile.
   * `brew install yarn`
 
 
