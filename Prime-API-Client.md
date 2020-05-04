@@ -83,20 +83,49 @@ For additional details on the endpoints, view the [API Endpoints documentation](
 ----
 ## Usage
 
-The Prime API client works by sending an http request to a running server. To use the client, you must run the server locally before attempting to send a request to the API endpoint. 
+The Prime API client works by sending an http request to a running server. To use the client, you must [run the server locally](https://github.com/transcom/prime_api_deliverable/wiki/Getting-Started) before attempting to send a request to the API endpoint. 
 
 Once the local development server is running, you may use the client in an insecure mode. 
 `prime-api-client --insecure`
 
-This will default to contacting the locally running server at `primelocal:9443`
+This will default to contacting the server at `primelocal:9443`
 
+## Getting Help
+
+You can get help for a _specific command_ in the client by using --help after the command name. 
+
+```
+prime-api-client --insecure update-mto-shipment --help
+
+  This command updates an MTO shipment.
+  It requires the caller to pass in a file using the --filename arg.
+  The file should contain path parameters, headers and a body for the payload.
+
+  Endpoint path: move-task-orders/{moveTaskOrderID}/mto-shipments/{mtoShipmentID}
+  The file should contain json as follows:
+    {
+      "mtoShipmentID": <uuid string>,
+      "ifMatch": <eTag>,
+      "body": <MTOShipment>
+    }
+  Please see API documentation for full details on the endpoint definition.
+
+Usage:
+  prime-api-client update-mto-shipment [flags]
+
+Flags:
+      --filename string   Name of the file being passed in
+  -h, --help              help for update-mto-shipment
+```
+
+## Simple Command Example
 A simple command like `fetch-mtos` requires no parameters, headers or body in the http request.
 
-## Command: `fetch-mtos`
+### Command: `fetch-mtos`
 * Fetches all move task orders
   * `GET /move-task-orders`
 
-### Usage
+### Run
 In your shell, run:
 
 ```bash
@@ -123,20 +152,46 @@ Sample output:
 ]
 ```
 
-### Flags
-  * `--insecure` - Skips TLS verification if you do not have a CAC
+## Advanced Command
+A more complex command might require headers, path parameters or a body, or all three. 
 
-----
+We pass these values in a json file at the command-line. The way you'll structure the json is different than Postman or other tools. 
 
-## Command: `update-mto-shipment`
+You place the header and path parameters at the top level of the json, and the body is a nested object. 
+```
+{
+  "headerParam1": "headerValue1",
+  "headerParam2": "headerValue2",
+  "pathParam1": "pathValue1",
+  "body": <bodyObject>
+}
+```
+
+One example of a command that uses path parameters, headers, and `eTag` is the `update-mto-shipment` command.
+It requires the following:
+* A path parameter `mtoShipmentID`
+* A header parameter `If-Match`
+* A body with the updated MTO Shipment
+
+
+### ETags
+Before updating an object, you need to figure out the eTag of the object you'll be updating. 
+
+It represents the state of the object when you last received it. To avoid conflict, your eTag must match what is currently in the database for this object. 
+
+You should have received it the last time you updated the object but can also find it for most objects using the `fetch-mtos` sub-command. 
+
+### Command: `update-mto-shipment`
 * Updates an existing mto shipment
   * `PUT /mto-shipments/{mtoShipmentID}`
 
-### Usage
+You can see documentation of the endpoint in the [Redoc](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints) to get the details. 
+
+### Run
 In your shell, run:
 
 ```bash
-prime-api-client --insecure update-mto-shipment --etag {ETAG} --filename {PATH TO FILE} | jq
+prime-api-client --insecure update-mto-shipment --filename {PATH TO FILE} | jq
 ```
 
 Sample Output:
@@ -166,29 +221,16 @@ Sample Output:
   ...
 }
 ```
+## Polymorphic API Example
+Some APIs have polymorphic types, which means you'll have to supply the `modelType` as well as the contents. 
 
-### Required Data (#TODO - Refactor)
-Before updating a shipment, you need to figure out the ID and the eTag of the shipment you'll be updating. You can accomplish this by using the `fetch-mtos` sub-command. You must also have data to pass in the form of a JSON file. Data must have at least the ID of the MTO Shipment being updated. Additionally, any field you are attempting to update should be part of this data. For example:
+Create MTO Service Item is an example of a polymorphic typed API.
 
-```json
-{
-  "id": "df2725cf-ee88-4fe5-90e7-a693b551dd3a",
-  "actualPickupDate": "2020-03-25"
-}
-```
-
-There are some fields that _cannot_ be updated using this endpoint. They should not be included in this JSON file. To see the list of fields that may be updated, please build and view the API documentation for this endpoint using [these instructions](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints).
-
-### Flags
-  * `--insecure` - Skips TLS verification if you do not have a CAC
-  * `--filename {PATH/TO/FILE}` - JSON file containing data required for API call
-
----
+Please see the [Redoc](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints) for full details. 
 
 ## Command: `create-mto-service-item`
 * Creates a new mto service item for a shipment
   * `POST /move-task-orders/{moveTaskOrderID}/mto-shipments/{mtoShipmentID}/mto-service-items`
-
 
 ### Usage
 In your shell, run:
@@ -209,23 +251,5 @@ Sample Output:
   "reServiceID": "998beda7-e390-4a83-b15e-578a24326937"
 }
  ```
-
-### Required Data (#TODO - Refactor)
-Before creating a new MTO service item, you need to figure out the ID and the MTO ID of the shipment you'll be updating. You can accomplish this by using the `fetch-mtos` command. You must also have data to pass in the form of a JSON file. Data must have at least the ID and MTO ID plus the Model Type, Pickup Postal Code, and Reason for the new service item. For example:
-
-  ```json
- {
-   "modelType": "MTOServiceItemDOFSIT",
-   "moveTaskOrderID": "5d4b25bb-eb04-4c03-9a81-ee0398cb7791",
-   "mtoShipmentID": "df2725cf-ee88-4fe5-90e7-a693b551dd3a",
-   "pickupPostalCode": "90802",
-   "reason": "sometimes stuff happens"
- }
-  ```
-
-
-### Flags
-  * `--insecure` - Skips TLS verification if you do not have a CAC
-  * `--filename {PATH/TO/FILE}` - JSON file containing data required for API call
 
 
