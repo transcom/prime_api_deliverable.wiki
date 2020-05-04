@@ -152,7 +152,7 @@ Sample output:
 ]
 ```
 
-## Advanced Command
+## Advanced Command Example
 A more complex command might require headers, path parameters or a body, or all three. 
 
 We pass these values in a json file at the command-line. The way you'll structure the json is different than Postman or other tools. 
