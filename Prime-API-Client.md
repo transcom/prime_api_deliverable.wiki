@@ -101,7 +101,7 @@ prime-api-client --insecure update-mto-shipment --help
   It requires the caller to pass in a file using the --filename arg.
   The file should contain path parameters, headers and a body for the payload.
 
-  Endpoint path: move-task-orders/{moveTaskOrderID}/mto-shipments/{mtoShipmentID}
+  Endpoint path: mto-shipments/{mtoShipmentID}
   The file should contain json as follows:
     {
       "mtoShipmentID": <uuid string>,
