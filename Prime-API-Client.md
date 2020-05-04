@@ -81,6 +81,16 @@ The tool uses the jq library to process JSON on the command line, which was inst
 For additional details on the endpoints, view the [API Endpoints documentation](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints).
 
 ----
+## Usage
+
+The Prime API client works by sending an http request to a running server. To use the client, you must run the server locally before attempting to send a request to the API endpoint. 
+
+Once the local development server is running, you may use the client in an insecure mode. 
+`prime-api-client --insecure`
+
+This will default to contacting the locally running server at `primelocal:9443`
+
+A simple command like `fetch-mtos` requires no parameters, headers or body in the http request.
 
 ## Command: `fetch-mtos`
 * Fetches all move task orders
