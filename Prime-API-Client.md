@@ -25,15 +25,19 @@ Usage:
   prime-api-client [command]
 
 Available Commands:
-  completion                            Generates bash completion scripts
-  create-mto-service-item               Create mto service item
-  create-payment-request                Create payment request
-  fetch-mtos                            fetch mtos
-  help                                  Help about any command
-  support-get-mto                       Get an individual mto
-  support-make-mto-available-to-prime   Make mto available to prime
-  support-update-payment-request-status Update payment request status for prime
-  update-mto-shipment                   Update MTO shipment
+  completion                             Generates bash completion scripts
+  create-mto-service-item                Create mto service item
+  create-payment-request                 Create payment request
+  fetch-mtos                             fetch mtos
+  help                                   Help about any command
+  support-create-mto                     Create a MoveTaskOrder
+  support-get-mto                        Get an individual mto
+  support-make-mto-available-to-prime    Make mto available to prime
+  support-patch-mto-shipment-status      Update MTO shipment status for prime
+  support-update-mto-service-item-status Update service item status
+  support-update-payment-request-status  Update payment request status for prime
+  update-mto-shipment                    update mto shipment
+  update-post-counseling-info            update post counseling info
 
 Flags:
       --cac                   Use a CAC for authentication
@@ -59,10 +63,19 @@ The tool uses the jq library to process JSON on the command line, which was inst
 
 | Commands | API Endpoint| Description|
 | ------------- | ------------- | ------------- |
-| `fetch-mtos` | `GET /move-task-orders` | Fetches all the move task orders |
-| `update-mto-shipment`| `PUT /mto-shipments/{mtoShipmentID}` | Updates an mto shipment |
-| `create-mto-service-item` | `POST /move-task-orders/{moveTaskOrderID}/mto-shipments/{mtoShipmentID}/mto-service-items` | Creates a new mto service item for a shipment |
-| `create-payment-request` | `POST /payment-requests` | Creates a new payment request |
+| `create-mto-service-item` | `POST /move-task-orders/{moveTaskOrderID}/mto-shipments/{mtoShipmentID}/mto-service-items` | `Create mto service item`|
+| `create-payment-request` | `POST /payment-requests` | `Create payment request`|
+| `update-mto-shipment` | `PUT /mto-shipments/{mtoShipmentID}` | `update mto shipment`|
+| `update-post-counseling-info` | | `update post counseling info`|
+| `fetch-mtos` | `GET /move-task-orders` | `Fetch mtos`|
+| `support-create-mto` | | `Create a MoveTaskOrder`|
+| `support-get-mto` | | `Get an individual mto`|
+| `support-make-mto-available-to-prime` | | `Make mto available to prime`|
+| `support-patch-mto-shipment-status` | | `Update MTO shipment status for prime`|
+| `support-update-mto-service-item-status` | | `Update service item status`|
+| `support-update-payment-request-status` | | `Update payment request status for prime`|
+
+
 
 
 For additional details on the endpoints, view the [API Endpoints documentation](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints).
