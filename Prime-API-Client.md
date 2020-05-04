@@ -66,14 +66,14 @@ The tool uses the jq library to process JSON on the command line, which was inst
 | `create-mto-service-item` | `POST /move-task-orders/{moveTaskOrderID}/mto-shipments/{mtoShipmentID}/mto-service-items` | `Create mto service item`|
 | `create-payment-request` | `POST /payment-requests` | `Create payment request`|
 | `update-mto-shipment` | `PUT /mto-shipments/{mtoShipmentID}` | `update mto shipment`|
-| `update-post-counseling-info` | | `update post counseling info`|
+| `update-post-counseling-info` | `PATCH /move-task-orders/{moveTaskOrderID}/post-counseling-info` | `update post counseling info`|
 | `fetch-mtos` | `GET /move-task-orders` | `Fetch mtos`|
-| `support-create-mto` | | `Create a MoveTaskOrder`|
-| `support-get-mto` | | `Get an individual mto`|
-| `support-make-mto-available-to-prime` | | `Make mto available to prime`|
-| `support-patch-mto-shipment-status` | | `Update MTO shipment status for prime`|
-| `support-update-mto-service-item-status` | | `Update service item status`|
-| `support-update-payment-request-status` | | `Update payment request status for prime`|
+| `support-create-mto` | `POST /move-task-orders` | `Create a MoveTaskOrder`|
+| `support-get-mto` | `GET /move-task-orders/{moveTaskOrderID}` | `Get an individual mto`|
+| `support-make-mto-available-to-prime` | `PATCH /move-task-orders/{moveTaskOrderID}/status` | `Make mto available to prime`|
+| `support-patch-mto-shipment-status` | `PATCH /mto-shipments/{mtoShipmentID}/status` | `Update MTO shipment status for prime`|
+| `support-update-mto-service-item-status` | `PATCH /service-items/{mtoServiceItemID}/status` | `Update service item status`|
+| `support-update-payment-request-status` | `PATCH /payment-requests/{paymentRequestID}/status` | `Update payment request status for prime`|
 
 
 
@@ -232,7 +232,7 @@ Please see the [Redoc](https://github.com/transcom/prime_api_deliverable/wiki/AP
 * Creates a new mto service item for a shipment
   * `POST /move-task-orders/{moveTaskOrderID}/mto-shipments/{mtoShipmentID}/mto-service-items`
 
-### Usage
+### Run
 In your shell, run:
 ```bash
   prime-api-client --insecure create-mto-service-item --filename {PATH TO FILE} | jq
