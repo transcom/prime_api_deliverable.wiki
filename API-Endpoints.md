@@ -12,15 +12,28 @@ If you have not already checked out the `transcom/mymove` repo, follow the instr
 
 ## Documentation Using ReDoc
 
-* Install redoc-cli
+### Install redoc-cli
   * `yarn add redoc-cli`
   * If you use `npx`, skip to the next step.
-* Generate docs
+
+### About redoc-cli
+ReDoc uses the following command to generate documentation from yaml:
+
+`redoc-cli serve [-p PORT] /path/to/file.yaml`
+
+* The default port is `8080`. 
+* You may optionally pass in a different port. If you want to view the Prime API and Support API docs at the same time, you'll need to pass in a different port for one of your instances.
+
+### Generate Docs
   * `redoc-cli serve swagger/prime.yaml`
-  * or use npx:
+  * In a separate terminal window, run:
+    * `redoc-cli serve -p 8000 swagger/support.yaml`
+  * or use `npx`:
     * `npx redoc-cli serve swagger/prime.yaml`
+    * In a separate terminal window, run:
+      * `npx redoc-cli serve -p 8000 swagger/support.yaml`
  
-* View docs at `http://localhost:8080`
+* View docs at `http://localhost:8080`, or if you passed in a specific port,  `http://localhost:<PORT>`
 
 * If successful, you should see the API endpoints documentation (copy may be different from screenshot):
 
