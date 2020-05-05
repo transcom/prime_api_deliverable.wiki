@@ -33,7 +33,7 @@ ReDoc uses the following command to generate and serve documentation from yaml:
     * In a separate terminal window, run:
       * `npx redoc-cli serve -p 8000 swagger/support.yaml`
  
-* View docs at `http://localhost:8080`, or if you passed in a specific port,  `http://localhost:<PORT>`
+* View docs at `http://localhost:8080`, or if you passed in a specific port, `http://localhost:<PORT>`
 
 * If successful, you should see the API endpoints documentation (copy may be different from screenshot):
 
