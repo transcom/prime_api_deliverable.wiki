@@ -17,7 +17,7 @@ If you have not already checked out the `transcom/mymove` repo, follow the instr
   * If you use `npx`, skip to the next step.
 
 ### About redoc-cli
-ReDoc uses the following command to generate documentation from yaml:
+ReDoc uses the following command to generate and serve documentation from yaml:
 
 `redoc-cli serve [-p PORT] /path/to/file.yaml`
 
