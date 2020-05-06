@@ -10,12 +10,13 @@ This page contains resources to help you set up your environment correctly, plus
 * Make sure you have the server running via `make run_prime_docker`. For more setup help, check out [Getting Started](https://github.com/transcom/prime_api_deliverable/wiki/Getting-Started).
 
 ## Import YAML
-You can simplify your setup process by importing the `swagger/prime.yaml` file, located in the `transcom/mymove` directory.
+You can simplify your setup process by importing the yaml files into Postman and creating a collection for each set of endpoints: [`prime.yaml`](https://github.com/transcom/mymove/blob/master/swagger/prime.yaml) for the Prime API, and [`support.yaml`](https://github.com/transcom/mymove/blob/master/swagger/support.yaml) for the support endpoints.
 
 * In the Postman app, click the **Import** button in the top left corner.
 * Under the **Import File** tab, click **Choose Files.**
 * Navigate to the `mymove/swagger` directory, select `prime.yaml`, and click **Open**.
 * Click **Next** to create a collection of the Prime API endpoints.
+* Repeat this process, selecting `support.yaml` instead.
 
 ## Example: GET
 For this example, let's make a GET request to the `/move-task-orders` endpoint, which will return all move task orders.
