@@ -27,7 +27,7 @@ Make sure you've selected the correct environment for the set of endpoints you'r
 
 Learn more about the endpoints in the [API Endpoints section](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints).
 
-[## Example: GET
+## Example: GET
 For this example, let's make a GET request to the `/move-task-orders` endpoint, which will return all move task orders.
 
 * Looking at the [generated API docs](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints#documentation-using-redoc), we can see there are no required params or headers.
