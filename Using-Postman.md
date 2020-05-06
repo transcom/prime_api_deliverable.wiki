@@ -6,6 +6,7 @@ This page contains resources to help you set up your environment correctly, plus
 
 * Download the [Postman app](https://www.postman.com/downloads/)
 * [Configure Postman for mutual TLS](https://github.com/transcom/prime_api_deliverable/wiki/Authentication#set-up-postman-for-mutual-tls)
+* [Set up your Postman environments](https://github.com/transcom/prime_api_deliverable/wiki/Authentication#postman-environment-settings)
 * Generate and view the [API Endpoints docs](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints#documentation-using-redoc) for reference
 * Make sure you have the server running via `make run_prime_docker`. For more setup help, check out [Getting Started](https://github.com/transcom/prime_api_deliverable/wiki/Getting-Started).
 
