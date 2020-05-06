@@ -19,11 +19,18 @@ You can simplify your setup process by importing the yaml files into Postman and
 * Click **Next** to create a collection of the Prime API endpoints.
 * Repeat this process, selecting `support.yaml` instead.
 
-## Example: GET
+## Select Postman Environment
+Make sure you've selected the correct environment for the set of endpoints you're using.
+
+* When using the Prime API, select the [Prime Local Environment](https://github.com/transcom/prime_api_deliverable/wiki/Authentication#postman-environment-settings) from the dropdown menu in the top right corner.
+* When using the Support API, select the [Support Environment](https://github.com/transcom/prime_api_deliverable/wiki/Authentication#postman-environment-settings) from the dropdown menu in the top right corner.
+
+Learn more about the endpoints in the [API Endpoints section](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints).
+
+[## Example: GET
 For this example, let's make a GET request to the `/move-task-orders` endpoint, which will return all move task orders.
 
 * Looking at the [generated API docs](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints#documentation-using-redoc), we can see there are no required params or headers.
-* In Postman, select your [Prime Local Environment](https://github.com/transcom/prime_api_deliverable/wiki/Authentication#set-up-postman-for-mutual-tls) from the dropdown menu in the top right corner.
 * In the left sidebar, click on the `move.mil API` collection folder > `move-task-orders` folder.
 * Click `GET  Gets all move task orders` to open the request window.
 
