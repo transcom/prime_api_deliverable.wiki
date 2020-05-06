@@ -1,5 +1,12 @@
 ## About
-The Prime API uses the [Swagger 2.0 spec](https://swagger.io/docs/specification/2-0/basic-structure/) and [ReDoc CLI](https://github.com/Redocly/redoc/blob/master/cli/README.md) to provide the most up-to-date documentation for developers. 
+The Prime API is a RESTful API that enables the Prime contractor to request information about upcoming moves, update the details and status of those moves, and make payment requests. It uses Mutual TLS for authentication procedures. 
+
+The API consists of the prime and support endpoints. The prime endpoints will be used in production. The support endpoints provide additional functionality for testing and are not available in production.
+
+The supported production interactions can be seen in the [sequence diagram](https://github.com/transcom/prime_api_deliverable/wiki/Sequence-Diagram). The endpoint documentation can be viewed using Redoc as described here.
+
+## Documentation Using ReDoc
+It is a REST API that uses the [Swagger 2.0 spec](https://swagger.io/docs/specification/2-0/basic-structure/) and [ReDoc CLI](https://github.com/Redocly/redoc/blob/master/cli/README.md) to provide the most up-to-date documentation for developers.
 
 ReDoc CLI uses two yaml files committed to the master branch of the `transcom/mymove` repo to auto-generate API documentation. This ensures that the docs are in sync with the latest version of the API. 
 
@@ -9,8 +16,6 @@ ReDoc CLI uses two yaml files committed to the master branch of the `transcom/my
 If you have not already checked out the `transcom/mymove` repo, follow the instructions in [Getting Started: Checkout Project](https://github.com/transcom/prime_api_deliverable/wiki/Getting-Started#checkout-project).
 
 **Important**: Make sure to always pull the latest from `transcom/mymove` before generating docs in case there are any updates.
-
-## Documentation Using ReDoc
 
 ### Install redoc-cli
   * `yarn add redoc-cli`
