@@ -64,6 +64,8 @@ You'll need to configure the **base url** for your environment.
 
 <img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman_manage_environment_add.png" width="50%" alt="Postman environment add dialog">
 
-* Select the new environment from the environment dropdown menu in the top right corner of the application.
+* Select the new environment from the environment dropdown menu in the top right corner of the application (to the left of the gear icon used previously).
+
+* **You're good to go!** Now you can start making requests to the Prime API using Postman.
 
 
