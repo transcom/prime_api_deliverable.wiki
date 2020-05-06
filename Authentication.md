@@ -43,8 +43,9 @@ If you are planning to use [Postman](https://www.getpostman.com/) for testing th
 
 ### Postman Environment settings
 
-You'll need to configure the **base url** for your environment.
+You'll need to configure the **base url** for your environments: One for the main, production-ready [Prime API](https://github.com/transcom/mymove/blob/master/swagger/prime.yaml), and one for the [Support API](https://github.com/transcom/mymove/blob/master/swagger/support.yaml), which provides non-production endpoints to help with development.
 
+#### Prime API Environment
 * Click on the **gear icon** in the right-hand corner near the top of the window. 
   * It's located below the environment dropdown menu in the upper right of the application.
 
@@ -68,4 +69,12 @@ You'll need to configure the **base url** for your environment.
 
 * **You're good to go!** Now you can start making requests to the Prime API using Postman.
 
+#### Support API Environment
+Repeat the same process as setting up your Prime API environment, changing the following values in the Manage Environment modal:
 
+* For **Environment Name**, use something recognizable such as "Support API Development".
+* Fill in the following values in the table provided:
+  * **Variable** `baseUrl`
+  * **Initial Value** `https://primelocal:9443/support/v1`
+  * **Current Value** `https://primelocal:9443/support/v1`
+* Click **Add**. Close the modal dialog.
