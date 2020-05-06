@@ -93,6 +93,7 @@ This will default to contacting the server at `primelocal:9443`
 ## Getting Help
 
 You can get help for a _specific command_ in the client by using --help after the command name. 
+This is just an example, do use the client to get an up-to-date version of this command.
 
 ```
 prime-api-client --insecure update-mto-shipment --help
@@ -117,6 +118,12 @@ Flags:
       --filename string   Name of the file being passed in
   -h, --help              help for update-mto-shipment
 ```
+## Support Commands
+The commands in the above list that start with `support-` comprise a suite of endpoints that will enable testing of the workflow. 
+
+They won't exist on production servers and therefore, shouldn't be relied on for any interactions in production.
+
+They do exist in the local dev environment.
 
 ## Simple Command Example
 A simple command like `fetch-mtos` requires no parameters, headers or body in the http request.
