@@ -48,4 +48,6 @@ ReDoc uses the following command to generate and serve documentation from yaml:
 
 ----
 
-_Related_: [Using the Prime API Client](https://github.com/transcom/prime_api_deliverable/wiki/Prime-API-Client) | [Using Postman](https://github.com/transcom/prime_api_deliverable/wiki/Using-Postman)
+## Testing the API
+### [Using the Prime API Client](https://github.com/transcom/prime_api_deliverable/wiki/Prime-API-Client)
+### [Using Postman](https://github.com/transcom/prime_api_deliverable/wiki/Using-Postman)
