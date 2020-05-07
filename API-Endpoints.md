@@ -31,14 +31,15 @@ ReDoc uses the following command to generate and serve documentation from yaml:
 
 ### Generate Docs
   * `redoc-cli serve swagger/prime.yaml`
-  * In a separate terminal window, run:
+  * For support, in a separate terminal window, run:
     * `redoc-cli serve -p 8000 swagger/support.yaml`
   * or use `npx`:
     * `npx redoc-cli serve swagger/prime.yaml`
-    * In a separate terminal window, run:
+    * For support, in a separate terminal window, run:
       * `npx redoc-cli serve -p 8000 swagger/support.yaml`
  
 * View docs at `http://localhost:8080`, or if you passed in a specific port, `http://localhost:<PORT>`
+  * Use `http://localhost:8000` for the support docs if you have completed all of the above steps.
 
 * If successful, you should see the API endpoints documentation (copy may be different from screenshot):
 
