@@ -79,6 +79,25 @@ Repeat the same process as setting up your Prime API environment, changing the f
   * **Current Value** `https://primelocal:9443/support/v1`
 * Click **Add**. Close the modal dialog.
 
+#### Alternate Joint Environment (Optional)
+It is possible to set up one environment to handle both the Prime and Support APIs. This can be advantageous because it eliminates the need to switch the environment selected frequently during testing. However, it does require a few extra setup steps. 
+
+Repeat the same process as above. When you reach the step of creating your environment, add two extra variables with the following values: 
+
+* **Variable 1** - `baseUrl` | **Initial Value** - `https://primelocal:9443` | **Current Value** - `https://primelocal:9443`
+* **Variable 2** - `prime` | **Initial Value** - `prime/v1` | **Current Value** - `prime/v1`
+* **Variable 3** - `support` | **Initial Value** - `support/v1` | **Current Value** - `support/v1`
+
+<img src="https://github.com/transcom/prime_api_deliverable/blob/sw-mb-2565-joint-postman-env/images/postman-alt-env-1" alt="Postman joint environment setup">
+
+Now when you select a Prime API endpoint, you will need to make the url look like `{{baseUrl}}/{{prime}}/<endpoint path>`. Once you change this, click “Save” on the far right so that you will not have to change this format again.
+
+<img src="https://github.com/transcom/prime_api_deliverable/blob/sw-mb-2565-joint-postman-env/images/postman-alt-env-2" alt="Postman joint environment prime url">
+
+For a Support API endpoint, you should do the same but with `{{support}}` in the place of `{{prime}}`.
+
+<img src="https://github.com/transcom/prime_api_deliverable/blob/sw-mb-2565-joint-postman-env/images/postman-alt-env-3" alt="Postman joint environment support url">
+
 
 ----
 
