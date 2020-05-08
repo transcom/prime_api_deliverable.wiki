@@ -79,7 +79,7 @@ Repeat the same process as setting up your Prime API environment, changing the f
   * **Current Value** `https://primelocal:9443/support/v1`
 * Click **Add**. Close the modal dialog.
 
-#### Alternate Joint Environment (Optional)
+#### Joint Prime & Support Environment (Optional)
 It is possible to set up one environment to handle both the Prime and Support APIs. This can be advantageous because it eliminates the need to switch the environment selected frequently during testing. However, it does require a few extra setup steps. 
 
 Repeat the same process as above. When you reach the step of creating your environment, add two extra variables with the following values: 
