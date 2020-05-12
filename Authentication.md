@@ -88,15 +88,15 @@ Repeat the same process as above. When you reach the step of creating your envir
 * **Variable 2** - `prime` | **Initial Value** - `prime/v1` | **Current Value** - `prime/v1`
 * **Variable 3** - `support` | **Initial Value** - `support/v1` | **Current Value** - `support/v1`
 
-<img src="https://github.com/transcom/prime_api_deliverable/blob/sw-mb-2565-joint-postman-env/images/postman-alt-env-1.jpg" width="70%" alt="Postman joint environment setup">
+<img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman-alt-env-1.jpg" width="70%" alt="Postman joint environment setup">
 
 Now when you select a Prime API endpoint, you will need to make the url look like `{{baseUrl}}/{{prime}}/<endpoint path>`. Once you change this, click “Save” on the far right so that you will not have to change this format again.
 
-<img src="https://github.com/transcom/prime_api_deliverable/blob/sw-mb-2565-joint-postman-env/images/postman-alt-env-2.jpg" width="80%" alt="Postman joint environment prime url">
+<img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman-alt-env-2.jpg" width="80%" alt="Postman joint environment prime url">
 
 For a Support API endpoint, you should do the same but with `{{support}}` in the place of `{{prime}}`.
 
-<img src="https://github.com/transcom/prime_api_deliverable/blob/sw-mb-2565-joint-postman-env/images/postman-alt-env-3.jpg" width="60%" alt="Postman joint environment support url">
+<img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman-alt-env-3.jpg" width="60%" alt="Postman joint environment support url">
 
 
 ----
