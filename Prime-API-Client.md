@@ -239,7 +239,7 @@ Please see the [Redoc](https://github.com/transcom/prime_api_deliverable/wiki/AP
 
 ## Command: `create-mto-service-item`
 * Creates a new mto service item for a shipment
-  * `POST /move-task-orders/{moveTaskOrderID}/mto-shipments/{mtoShipmentID}/mto-service-items`
+  * `POST /mto-service-items`
 
 ### Run
 In your shell, run:
