@@ -64,7 +64,7 @@ The tool uses the jq library to process JSON on the command line, which was inst
 
 | Commands | API Endpoint| Description|
 | ------------- | ------------- | ------------- |
-| `create-mto-service-item` | `POST /move-task-orders/{moveTaskOrderID}/mto-shipments/{mtoShipmentID}/mto-service-items` | `Create mto service item`|
+| `create-mto-service-item` | `POST /mto-service-items` | `Create mto service item`|
 | `create-mto-shipment` | `POST /mto-shipments` | `Create MTO shipment`|
 | `create-payment-request` | `POST /payment-requests` | `Create payment request`|
 | `update-mto-shipment` | `PUT /mto-shipments/{mtoShipmentID}` | `update mto shipment`|
