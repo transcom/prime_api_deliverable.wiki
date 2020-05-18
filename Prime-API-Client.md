@@ -133,9 +133,9 @@ Flags:
 
 
 ## Simple Command Example
-A simple command like `fetch-mtos` requires no parameters, headers or body in the http request.
+A simple command like `fetch-mto-updates` requires no parameters, headers or body in the http request.
 
-### Command: `fetch-mtos`
+### Command: `fetch-mto-updates`
 * Fetches all move task orders
   * `GET /move-task-orders`
 
@@ -143,7 +143,7 @@ A simple command like `fetch-mtos` requires no parameters, headers or body in th
 In your shell, run:
 
 ```bash
- prime-api-client --insecure fetch-mtos | jq
+ prime-api-client --insecure fetch-mto-updates | jq
 ```
 
 Sample output:
@@ -188,12 +188,31 @@ It requires the following:
 * A header parameter `If-Match`
 * A body with the updated MTO Shipment
 
+The json file you would pass in as the request payload would then look something like:
+```json
+{
+  "mtoShipmentID": "05892b31-1374-4fbf-b9d8-184aa1a4ee7a",
+  "ifMatch": "MjAyMC0wNC0zMFQwMTowNDowOS44NDkwOTha",
+  "body": {
+    "actualPickupDate": "0001-01-01",
+    "agents": [...],
+    "destinationAddress": {...},
+    "firstAvailableDeliveryDate": "0001-01-01",
+    "pickupAddress": {...},
+    "scheduledPickupDate": "2018-03-16",
+    "secondaryDeliveryAddress": {...},
+    "secondaryPickupAddress": {...},
+    "shipmentType": "HHG"
+  }
+}
+```
+
 ### ETags
 Before updating an object, you need to figure out the eTag of the object you'll be updating. 
 
 It represents the state of the object when you last received it. To avoid conflict, your eTag must match what is currently in the database for this object. 
 
-You should have received it the last time you updated the object but can also find it for most objects using the `fetch-mtos` sub-command. 
+You should have received it the last time you updated the object but can also find it for most objects using the `fetch-mto-updates` sub-command. 
 
 ### Command: `update-mto-shipment`
 * Updates an existing mto shipment
