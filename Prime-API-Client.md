@@ -82,6 +82,14 @@ The tool uses the jq library, which was installed as a dependency for the Prime 
 
 For additional details on the endpoints, view the [API Endpoints documentation](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints).
 
+### Support Commands
+
+The commands in the above list that start with `support-` comprise a suite of endpoints that will enable testing of the workflow. 
+
+They won't exist on production servers and therefore, shouldn't be relied on for any interactions in production.
+
+They do exist in the local dev environment.
+
 
 ----
 ## Usage
@@ -122,15 +130,6 @@ Flags:
       --filename string   Name of the file being passed in
   -h, --help              help for update-mto-shipment
 ```
-
-
-## Support Commands
-
-The commands in the above list that start with `support-` comprise a suite of endpoints that will enable testing of the workflow. 
-
-They won't exist on production servers and therefore, shouldn't be relied on for any interactions in production.
-
-They do exist in the local dev environment.
 
 
 ## Simple Command Example
