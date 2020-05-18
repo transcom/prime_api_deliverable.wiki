@@ -17,7 +17,6 @@ make bin/prime-api-client
 
 * To test, run `prime-api-client` in your shell. You'll see the available commands and optional flags:
 
-
 ```
 Prime API client
 
@@ -27,18 +26,19 @@ Usage:
 Available Commands:
   completion                             Generates bash completion scripts
   create-mto-service-item                Create mto service item
-  create-mto-shipment                    Create MTO Shipment
+  create-mto-shipment                    Create MTO shipment
   create-payment-request                 Create payment request
-  fetch-mtos                             fetch mtos
+  create-upload                          Create payment request upload
+  fetch-mto-updates                      Fetch all MTOs available to prime
   help                                   Help about any command
-  support-create-mto                     Create a MoveTaskOrder
-  support-get-mto                        Get an individual mto
-  support-make-mto-available-to-prime    Make mto available to prime
-  support-patch-mto-shipment-status      Update MTO shipment status for prime
+  support-create-move-task-order         Create a MoveTaskOrder
+  support-get-move-task-order            Get an individual mto
+  support-update-move-task-order-status  Make mto available to prime
   support-update-mto-service-item-status Update service item status
+  support-update-mto-shipment-status     Update MTO shipment status for prime
   support-update-payment-request-status  Update payment request status for prime
-  update-mto-shipment                    update mto shipment
-  update-post-counseling-info            update post counseling info
+  update-mto-post-counseling-information update post counseling info
+  update-mto-shipment                    Update MTO shipment
 
 Flags:
       --cac                   Use a CAC for authentication
@@ -57,8 +57,10 @@ Flags:
 Use "prime-api-client [command] --help" for more information about a command.
 ```
 
+
 ## jq Library
-The tool uses the jq library to process JSON on the command line, which was installed as a dependency for the Prime Docker. In the following examples, you'll see ` | jq` added on to the end of all commands.
+The tool uses the jq library, which was installed as a dependency for the Prime Docker, to process JSON on the command line. In the following examples, you'll see ` | jq` added on to the end of all commands.
+
 
 ## Commands
 
@@ -67,20 +69,19 @@ The tool uses the jq library to process JSON on the command line, which was inst
 | `create-mto-service-item` | `POST /mto-service-items` | `Create mto service item`|
 | `create-mto-shipment` | `POST /mto-shipments` | `Create MTO shipment`|
 | `create-payment-request` | `POST /payment-requests` | `Create payment request`|
-| `update-mto-shipment` | `PUT /mto-shipments/{mtoShipmentID}` | `update mto shipment`|
+| `create-upload` | `POST /payment-requests/{paymentRequestID}/uploads` | `Create payment request upload`
+| `update-mto-shipment` | `PUT /mto-shipments/{mtoShipmentID}` | `Update MTO shipment`|
 | `update-post-counseling-info` | `PATCH /move-task-orders/{moveTaskOrderID}/post-counseling-info` | `update post counseling info`|
-| `fetch-mtos` | `GET /move-task-orders` | `Fetch mtos`|
-| `support-create-mto` | `POST /move-task-orders` | `Create a MoveTaskOrder`|
-| `support-get-mto` | `GET /move-task-orders/{moveTaskOrderID}` | `Get an individual mto`|
-| `support-make-mto-available-to-prime` | `PATCH /move-task-orders/{moveTaskOrderID}/status` | `Make mto available to prime`|
-| `support-patch-mto-shipment-status` | `PATCH /mto-shipments/{mtoShipmentID}/status` | `Update MTO shipment status for prime`|
+| `fetch-mto-updates` | `GET /move-task-orders` | `Fetch all MTOs available to prime`|
+| `support-create-move-task-order` | `POST /move-task-orders` | `Create a MoveTaskOrder`|
+| `support-get-move-task-order` | `GET /move-task-orders/{moveTaskOrderID}` | `Get an individual mto`|
+| `support-update-move-task-order-status` | `PATCH /move-task-orders/{moveTaskOrderID}/status` | `Make mto available to prime`|
+| `support-update-mto-shipment-status` | `PATCH /mto-shipments/{mtoShipmentID}/status` | `Update MTO shipment status for prime`|
 | `support-update-mto-service-item-status` | `PATCH /service-items/{mtoServiceItemID}/status` | `Update service item status`|
 | `support-update-payment-request-status` | `PATCH /payment-requests/{paymentRequestID}/status` | `Update payment request status for prime`|
 
-
-
-
 For additional details on the endpoints, view the [API Endpoints documentation](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints).
+
 
 ----
 ## Usage
@@ -92,10 +93,11 @@ Once the local development server is running, you may use the client in an insec
 
 This will default to contacting the server at `primelocal:9443`
 
+
 ## Getting Help
 
 You can get help for a _specific command_ in the client by using --help after the command name. 
-This is just an example, do use the client to get an up-to-date version of this command.
+This is just an example; do use the client to get an up-to-date version of this command.
 
 ```
 prime-api-client --insecure update-mto-shipment --help
@@ -120,12 +122,16 @@ Flags:
       --filename string   Name of the file being passed in
   -h, --help              help for update-mto-shipment
 ```
+
+
 ## Support Commands
+
 The commands in the above list that start with `support-` comprise a suite of endpoints that will enable testing of the workflow. 
 
 They won't exist on production servers and therefore, shouldn't be relied on for any interactions in production.
 
 They do exist in the local dev environment.
+
 
 ## Simple Command Example
 A simple command like `fetch-mtos` requires no parameters, headers or body in the http request.
@@ -161,6 +167,7 @@ Sample output:
 ]
 ```
 
+
 ## Advanced Command Example
 A more complex command might require headers, path parameters or a body, or all three. 
 
@@ -181,7 +188,6 @@ It requires the following:
 * A path parameter `mtoShipmentID`
 * A header parameter `If-Match`
 * A body with the updated MTO Shipment
-
 
 ### ETags
 Before updating an object, you need to figure out the eTag of the object you'll be updating. 
@@ -230,12 +236,15 @@ Sample Output:
   ...
 }
 ```
+
+
 ## Polymorphic API Example
 Some APIs have polymorphic types, which means you'll have to supply the `modelType` as well as the contents. 
 
 Create MTO Service Item is an example of a polymorphic typed API.
 
 Please see the [Redoc](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints) for full details. 
+
 
 ## Command: `create-mto-service-item`
 * Creates a new mto service item for a shipment
