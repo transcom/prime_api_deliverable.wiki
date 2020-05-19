@@ -146,8 +146,7 @@ In your shell, run:
  prime-api-client --insecure fetch-mto-updates | jq
 ```
 
-Sample output:
-
+### Sample Output
 ```json
 [
   {
@@ -188,25 +187,6 @@ It requires the following:
 * A header parameter `If-Match`
 * A body with the updated MTO Shipment
 
-The json file you would pass in as the request payload would then look something like:
-```json
-{
-  "mtoShipmentID": "05892b31-1374-4fbf-b9d8-184aa1a4ee7a",
-  "ifMatch": "MjAyMC0wNC0zMFQwMTowNDowOS44NDkwOTha",
-  "body": {
-    "actualPickupDate": "0001-01-01",
-    "agents": [...],
-    "destinationAddress": {...},
-    "firstAvailableDeliveryDate": "0001-01-01",
-    "pickupAddress": {...},
-    "scheduledPickupDate": "2018-03-16",
-    "secondaryDeliveryAddress": {...},
-    "secondaryPickupAddress": {...},
-    "shipmentType": "HHG"
-  }
-}
-```
-
 ### ETags
 Before updating an object, you need to figure out the eTag of the object you'll be updating. 
 
@@ -220,6 +200,42 @@ You should have received it the last time you updated the object but can also fi
 
 You can see documentation of the endpoint in the [Redoc](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints) to get the details. 
 
+### Sample Input
+```json
+{
+  "mtoShipmentID": "05892b31-1374-4fbf-b9d8-184aa1a4ee7a",
+  "ifMatch": "MjAyMC0wNC0zMFQwMTowNDowOS44NDkwOTha",
+  "body": {
+    "actualPickupDate": "0001-01-01",
+    "agents": [
+      {
+        "agentType": "RELEASING_AGENT",
+        "email": "test@test.email.com",
+        "firstName": "Test",
+        "id": "c89b32d8-0852-4490-890d-fc495812c8d4",
+        "lastName": "Agent",
+      }
+    ],
+    "destinationAddress": {
+      "city": "Fairfield",
+      "country": "US",
+      "id": "9ad201fe-22de-40e2-a23a-1351f5690af2",
+      "postalCode": "94535",
+      "state": "CA",
+      "streetAddress1": "987 Any Avenue",
+      "streetAddress2": "P.O. Box 9876",
+      "streetAddress3": "c/o Some Person"
+    },
+    "firstAvailableDeliveryDate": "0001-01-01",
+    "pickupAddress": {...},
+    "scheduledPickupDate": "2018-03-16",
+    "secondaryDeliveryAddress": {...},
+    "secondaryPickupAddress": {...},
+    "shipmentType": "HHG"
+  }
+}
+```
+
 ### Run
 In your shell, run:
 
@@ -227,8 +243,7 @@ In your shell, run:
 prime-api-client --insecure update-mto-shipment --filename {PATH TO FILE} | jq
 ```
 
-Sample Output:
-
+### Sample Output
 ```json
 {
   "actualPickupDate": "2020-03-25",
@@ -259,34 +274,91 @@ Sample Output:
 ## Polymorphic API Example
 Some APIs have polymorphic types, which means you'll have to supply the `modelType` as well as the contents. 
 
-Create MTO Service Item is an example of a polymorphic typed API.
+Create MTO Service Item is an example of a polymorphic typed API. You'll need to decide which type of service item you wish to create first, and then create a json file modeled after the definition for that type. 
 
 Please see the [Redoc](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints) for full details. 
 
-
-## Command: `create-mto-service-item`
-* Creates a new mto service item for a shipment
+### Command: `create-mto-service-item`
+* Creates a new MTO service item for a move task order and a shipment
   * `POST /mto-service-items`
+
+### Sample Input
+* Example `MTO Service Item Shuttle` Model Type:
+```json
+{
+  "body": {
+    "reServiceCode": "DOSHUT",
+    "modelType": "MTOServiceItemShuttle",
+    "moveTaskOrderID": "da3f34cc-fb94-4e0b-1c90-ba3333cb7791",
+    "mtoShipmentID": "15d360aa-c80a-4fca-9502-8540fd28b139",
+    "reServiceName": "Test Create Service",
+    "description": "testing shuttle",
+    "reason": "shuttle reason"
+  }
+}
+```
+
+* Example `MTO Service Item DDFSIT` Model Type:
+```json
+{
+  "body": {
+    "reServiceCode": "DDFSIT",
+    "modelType": "MTOServiceItemDDFSIT",
+    "moveTaskOrderID": "da3f34cc-fb94-4e0b-1c90-ba3333cb7791",
+    "mtoShipmentID": "15d360aa-c80a-4fca-9502-8540fd28b139",
+    "reServiceName": "Test Create DDFSIT Service",
+    "type": "FIRST",
+    "timeMilitary1": "1430Z",
+    "firstAvailableDeliveryDate1": "2020-05-24",
+    "timeMilitary2": "1515Z",
+    "firstAvailableDeliveryDate2": "2020-05-30"
+  }
+}
+```
+
+* For more model types, please refer to the definitions in the API documentation.
 
 ### Run
 In your shell, run:
 ```bash
   prime-api-client --insecure create-mto-service-item --filename {PATH TO FILE} | jq
 ```
-Sample Output:
 
+### Sample Output
+* For `MTO Service Item Shuttle` example:
 ```json
 {
-  "pickupPostalCode": "90802",
-  "reServiceCode": "DOFSIT",
-  "reason": "sometimes stuff happens",
-  "eTag": "MjAyMC0wMy0yNVQxNjowMTowMS41ODg0MTha",
-  "id": "10873d77-b617-40a3-a66d-3b8f4389ba5e",
-  "modelType": "MTOServiceItemDOFSIT",
-  "moveTaskOrderID": "5d4b25bb-eb04-4c03-9a81-ee0398cb7791",
-  "reServiceID": "998beda7-e390-4a83-b15e-578a24326937"
+  "description": "testing shuttle",
+  "reServiceCode": "DOSHUT",
+  "reason": "shuttle reason",
+  "eTag": "MjAyMC0wNS0xOVQxNjowMDoyOS4wNzc1NTJa",
+  "id": "9c0a5174-29f9-44f2-b6d5-139c1ebbd6d9",
+  "modelType": "MTOServiceItemShuttle",
+  "moveTaskOrderID": "da3f34cc-fb94-4e0b-1c90-ba3333cb7791",
+  "mtoShipmentID": "15d360aa-c80a-4fca-9502-8540fd28b139",
+  "reServiceID": "d979e8af-501a-44bb-8532-2799753a5810",
+  "rejectionReason": "shuttle reason",
+  "status": "SUBMITTED"
 }
  ```
+
+* For `MTO Service Item DDFSIT` example:
+```json
+{
+  "firstAvailableDeliveryDate1": "2020-05-24",
+  "firstAvailableDeliveryDate2": "2020-05-30",
+  "reServiceCode": "DDFSIT",
+  "timeMilitary1": "1430Z",
+  "timeMilitary2": "1515Z",
+  "eTag": "MjAyMC0wNS0xOVQxNTo1Mzo0Ni4xNTE2Njha",
+  "id": "2d382ff2-db03-4098-8fe7-6d3a0360b85d",
+  "modelType": "MTOServiceItemDDFSIT",
+  "moveTaskOrderID": "da3f34cc-fb94-4e0b-1c90-ba3333cb7791",
+  "mtoShipmentID": "15d360aa-c80a-4fca-9502-8540fd28b139",
+  "reServiceID": "d0561c49-e1a9-40b8-a739-3e639a9d77af",
+  "status": "SUBMITTED"
+}
+```
 
 
 ----
