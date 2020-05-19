@@ -139,14 +139,14 @@ A simple command like `fetch-mto-updates` requires no parameters, headers or bod
 * Fetches all move task orders
   * `GET /move-task-orders`
 
-### Run
+#### Run
 In your shell, run:
 
 ```bash
  prime-api-client --insecure fetch-mto-updates | jq
 ```
 
-### Sample Output
+#### Sample Output
 ```json
 [
   {
@@ -200,7 +200,7 @@ You should have received it the last time you updated the object but can also fi
 
 You can see documentation of the endpoint in the [Redoc](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints) to get the details. 
 
-### Sample Input
+#### Sample Input
 ```json
 {
   "mtoShipmentID": "05892b31-1374-4fbf-b9d8-184aa1a4ee7a",
@@ -236,14 +236,14 @@ You can see documentation of the endpoint in the [Redoc](https://github.com/tran
 }
 ```
 
-### Run
+#### Run
 In your shell, run:
 
 ```bash
 prime-api-client --insecure update-mto-shipment --filename {PATH TO FILE} | jq
 ```
 
-### Sample Output
+#### Sample Output
 ```json
 {
   "actualPickupDate": "2020-03-25",
@@ -282,7 +282,7 @@ Please see the [Redoc](https://github.com/transcom/prime_api_deliverable/wiki/AP
 * Creates a new MTO service item for a move task order and a shipment
   * `POST /mto-service-items`
 
-### Sample Input
+#### Sample Input
 * Example `MTO Service Item Shuttle` Model Type:
 ```json
 {
@@ -318,13 +318,13 @@ Please see the [Redoc](https://github.com/transcom/prime_api_deliverable/wiki/AP
 
 * For more model types, please refer to the definitions in the API documentation.
 
-### Run
+#### Run
 In your shell, run:
 ```bash
   prime-api-client --insecure create-mto-service-item --filename {PATH TO FILE} | jq
 ```
 
-### Sample Output
+#### Sample Output
 * For `MTO Service Item Shuttle` example:
 ```json
 {
