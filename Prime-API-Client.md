@@ -192,7 +192,34 @@ Before updating an object, you need to figure out the eTag of the object you'll 
 
 It represents the state of the object when you last received it. To avoid conflict, your eTag must match what is currently in the database for this object. 
 
-You should have received it the last time you updated the object but can also find it for most objects using the `fetch-mto-updates` sub-command. 
+You should have received it the last time you updated the object but can also find it for most objects using the `fetch-mto-updates` sub-command. Example:
+
+```
+{
+  "createdAt": "2020-04-30",
+  "eTag": "MjAyMC0wNC0zMFQwMTowNDowOS44MzI5ODNa",
+  "id": "da3f34cc-fb94-4e0b-1c90-ba3333cb7791",
+  "isAvailableToPrime": true,
+  ...
+  "mtoShipments": [
+    {
+      "actualPickupDate": "0001-01-01",
+      "agents": [...],
+      "approvedDate": "0001-01-01",
+      "createdAt": "2020-04-30T01:04:09.849Z",
+      "customerRemarks": "please treat gently",
+      "destinationAddress": {...},
+      "eTag": "MjAyMC0wNC0zMFQwMTowNDowOS44NDkwOTha", <- ** you need this value for If-Match header
+      "firstAvailableDeliveryDate": "0001-01-01",
+      "id": "05892b31-1374-4fbf-b9d8-184aa1a4ee7a", <- ** you need this value for path parameter
+      "moveTaskOrderID": "da3f34cc-fb94-4e0b-1c90-ba3333cb7791",
+      "pickupAddress": {...},
+      ...
+    }
+  ],
+  ...
+}
+```
 
 ### Command: `update-mto-shipment`
 * Updates an existing mto shipment
