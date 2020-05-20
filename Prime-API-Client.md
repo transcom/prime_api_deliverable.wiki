@@ -38,7 +38,7 @@ Available Commands:
   support-update-mto-shipment-status     Update MTO shipment status for prime
   support-update-payment-request-status  Update payment request status for prime
   update-mto-post-counseling-information update post counseling info
-  update-mto-shipment                    Update MTO shipment
+  support-update-mto-shipment            Update MTO shipment
 
 Flags:
       --cac                   Use a CAC for authentication
@@ -70,8 +70,8 @@ The tool uses the jq library, which was installed as a dependency for the Prime 
 | `create-mto-shipment` | `POST /mto-shipments` | `Create MTO shipment`|
 | `create-payment-request` | `POST /payment-requests` | `Create payment request`|
 | `create-upload` | `POST /payment-requests/{paymentRequestID}/uploads` | `Create payment request upload`
-| `update-mto-shipment` | `PUT /mto-shipments/{mtoShipmentID}` | `Update MTO shipment`|
-| `update-post-counseling-info` | `PATCH /move-task-orders/{moveTaskOrderID}/post-counseling-info` | `update post counseling info`|
+| `support-update-mto-shipment` | `PUT /mto-shipments/{mtoShipmentID}` | `Update MTO shipment`|
+| `update-mto-post-counseling-info` | `PATCH /move-task-orders/{moveTaskOrderID}/post-counseling-info` | `update post counseling info`|
 | `fetch-mto-updates` | `GET /move-task-orders` | `Fetch all MTOs available to prime`|
 | `support-create-move-task-order` | `POST /move-task-orders` | `Create a MoveTaskOrder`|
 | `support-get-move-task-order` | `GET /move-task-orders/{moveTaskOrderID}` | `Get an individual mto`|
