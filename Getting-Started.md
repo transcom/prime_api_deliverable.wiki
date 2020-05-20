@@ -108,7 +108,7 @@ Wait for the script to finish running. When finished, you should see [#TODO--get
 To verify your setup is working correctly, you can quickly test the API using the `prime-api-client` CLI tool. For this example, we'll GET `/move-task-orders`, which returns an array of all move task orders.
 
 Run:
-`go run ./cmd/prime-api-client --insecure fetch-mtos`
+`go run ./cmd/prime-api-client --insecure fetch-mto-updates`
 
 You should see a response similar to:
 ```
