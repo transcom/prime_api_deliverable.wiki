@@ -1,5 +1,3 @@
-# Sample Java Client
-
 ## About
 The `transcom/prime_api_deliverable` repository includes a [sample Java client](https://github.com/transcom/prime_api_deliverable/tree/master/sample-java-client). It is generated using the [Swagger Codegen](https://github.com/swagger-api/swagger-codegen/tree/master) library, which auto-generates Java client files based on a yaml file.  
 
