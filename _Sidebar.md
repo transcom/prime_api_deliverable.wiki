@@ -6,6 +6,7 @@
     * [Generate Key](https://github.com/transcom/prime_api_deliverable/wiki/Local-Env:-Generate-Key)
   * [Prime Docker](https://github.com/transcom/prime_api_deliverable/wiki/Getting-Started#run-prime-docker)
   * [First API Call](https://github.com/transcom/prime_api_deliverable/wiki/Getting-Started#run-prime-api-client)
+  * [Sample Java Client](https://github.com/transcom/prime_api_deliverable/wiki/Sample-Java-Client)
 * [Authentication](https://github.com/transcom/prime_api_deliverable/wiki/Authentication)
   * [Mutual TLS](https://github.com/transcom/prime_api_deliverable/wiki/Authentication#mutual-tls)
   * [Using Postman + mTLS](https://github.com/transcom/prime_api_deliverable/wiki/Authentication#set-up-postman-for-mutual-tls)
