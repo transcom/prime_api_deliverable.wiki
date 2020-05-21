@@ -135,9 +135,15 @@ You should see a response similar to:
     ]
 ```
 
-Congrats! You've made your first call to the Prime API. For more details on using the Prime API Client, visit the [Using the Prime API Client](https://github.com/transcom/prime_api_deliverable/wiki/Prime-API-Client) section. To learn more about available endpoints, visit [API Endpoints](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints).
+Congrats! You've made your first call to the Prime API. 
+
 
 ### Shutting down Docker
 When you're finished testing, remember to shut down the server:
 
 `make docker_compose_down`
+
+### Next Steps
+* Learn how to use the Prime API Client: [Using the Prime API Client](https://github.com/transcom/prime_api_deliverable/wiki/Prime-API-Client)
+* Learn more about available endpoints: [API Endpoints](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints)
+* Auto-generate and develop your own client: [Sample Java Client](https://github.com/transcom/prime_api_deliverable/wiki/Sample-Java-Client)
