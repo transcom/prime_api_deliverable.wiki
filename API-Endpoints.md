@@ -6,7 +6,17 @@ The API consists of the prime and support endpoints. The prime endpoints will be
 The supported production interactions can be seen in the [sequence diagram](https://github.com/transcom/prime_api_deliverable/wiki/Sequence-Diagram). The endpoint documentation can be viewed using Redoc as described here.
 
 ## Documentation Using ReDoc
-It is a REST API that uses the [Swagger 2.0 spec](https://swagger.io/docs/specification/2-0/basic-structure/) and [ReDoc CLI](https://github.com/Redocly/redoc/blob/master/cli/README.md) to provide the most up-to-date documentation for developers.
+We use [ReDoc](https://github.com/Redocly/redoc/blob/master/cli/README.md) to provide the most up-to-date documentation for developers. Redoc is a package that generates interactive documentation from the OpenAPI yaml files that describe the Milmove API.
+
+There are a number of ways to use Redoc to view the documentation. 
+
+### Web links
+You can view the documentation in master directly using these links. 
+* **[Milmove Prime API Documentation](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/transcom/mymove/master/swagger/prime.yaml)**
+* **[Milmove Support API Documentation](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/transcom/mymove/master/swagger/support.yaml)**
+
+### Local server
+You can also run a local server if you want to point to specific versions of files. 
 
 ReDoc CLI uses two yaml files committed to the master branch of the `transcom/mymove` repo to auto-generate API documentation. This ensures that the docs are in sync with the latest version of the API. 
 
