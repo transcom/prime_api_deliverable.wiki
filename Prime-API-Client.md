@@ -96,7 +96,8 @@ They do exist in the local dev environment.
 
 The Prime API client works by sending an http request to a running server. To use the client against a local instance, you must [run the server locally](https://github.com/transcom/prime_api_deliverable/wiki/Getting-Started) before attempting to send a request to the API endpoint. 
 
-Once the local development server is running, you may use the client in an insecure mode. 
+Once the local development server is running, you may use the client in an insecure mode:
+ 
 `prime-api-client --insecure`
 
 This will default to contacting the server at `primelocal:9443`
