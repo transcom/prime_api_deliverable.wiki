@@ -59,7 +59,7 @@ Use "prime-api-client [command] --help" for more information about a command.
 
 
 ## jq Library
-The tool uses the jq library, which was installed as a dependency for the Prime Docker, to process JSON on the command line. In the following examples, you'll see ` | jq` added on to the end of all commands.
+Our examples take advantage of the jq library, which was installed as a dependency for the Prime Docker, to process and format JSON on the command line. You'll see ` | jq` added on to the end of all commands--this is an optional step to make the output more readable. If you experience issues with calling a command, dropping the `| jq` prefix may help you troubleshoot the problem.
 
 
 ## Commands
@@ -94,12 +94,14 @@ They do exist in the local dev environment.
 ----
 ## Usage
 
-The Prime API client works by sending an http request to a running server. To use the client, you must [run the server locally](https://github.com/transcom/prime_api_deliverable/wiki/Getting-Started) before attempting to send a request to the API endpoint. 
+The Prime API client works by sending an http request to a running server. To use the client against a local instance, you must [run the server locally](https://github.com/transcom/prime_api_deliverable/wiki/Getting-Started) before attempting to send a request to the API endpoint. 
 
 Once the local development server is running, you may use the client in an insecure mode. 
 `prime-api-client --insecure`
 
 This will default to contacting the server at `primelocal:9443`
+
+To use the client with our deployed environments, staging and production, you will need to have registered your CAC certificates and use those to connect to the server. The `--insecure` option will no longer be available to you in these environments. More instructions on how to interact with the Prime API in deployed environments coming soon #TODO
 
 
 ## Getting Help
