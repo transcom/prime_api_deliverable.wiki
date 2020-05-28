@@ -100,6 +100,7 @@ cd mymove
 
 ## Run Prime Docker
 Make sure you've [installed the dependencies](#install-dependencies) before proceeding. From the `/mymove` directory, run:
+
 `make run_prime_docker`
 
 Wait for the script to finish running. When finished, you should see [#TODO--get expected view/text].
