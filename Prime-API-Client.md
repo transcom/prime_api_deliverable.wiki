@@ -37,6 +37,7 @@ Available Commands:
   support-update-mto-service-item-status Update service item status
   support-update-mto-shipment-status     Update MTO shipment status for prime
   support-update-payment-request-status  Update payment request status for prime
+  support-get-mto-payment-request.       Get all payment requests for a given MTO
   update-mto-post-counseling-information update post counseling info
   support-update-mto-shipment            Update MTO shipment
 
@@ -79,6 +80,7 @@ Our examples take advantage of the jq library, which was installed as a dependen
 | `support-update-mto-shipment-status` | `PATCH /mto-shipments/{mtoShipmentID}/status` | `Update MTO shipment status for prime`|
 | `support-update-mto-service-item-status` | `PATCH /service-items/{mtoServiceItemID}/status` | `Update service item status`|
 | `support-update-payment-request-status` | `PATCH /payment-requests/{paymentRequestID}/status` | `Update payment request status for prime`|
+| `support-get-mto-payment-request` | `GET /move-task-orders/{moveTaskOrderID}/payment-requests` | `Gets all payment requests for a given move task order`|
 
 For additional details on the endpoints, view the [API Endpoints documentation](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints).
 
