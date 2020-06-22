@@ -31,7 +31,7 @@ Available Commands:
   create-upload                          Create payment request upload
   fetch-mto-updates                      Fetch all MTOs available to prime
   help                                   Help about any command
-  support-list-mtos.                     Fetch all MTOs
+  support-list-mtos                      Fetch all MTOs
   support-create-move-task-order         Create a MoveTaskOrder
   support-get-move-task-order            Get an individual mto
   support-update-move-task-order-status  Make mto available to prime
