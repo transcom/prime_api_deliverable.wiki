@@ -31,6 +31,7 @@ Available Commands:
   create-upload                          Create payment request upload
   fetch-mto-updates                      Fetch all MTOs available to prime
   help                                   Help about any command
+  support-list-mtos.                     Fetch all MTOs
   support-create-move-task-order         Create a MoveTaskOrder
   support-get-move-task-order            Get an individual mto
   support-update-move-task-order-status  Make mto available to prime
@@ -74,6 +75,7 @@ Our examples take advantage of the jq library, which was installed as a dependen
 | `support-update-mto-shipment` | `PUT /mto-shipments/{mtoShipmentID}` | `Update MTO shipment`|
 | `update-mto-post-counseling-info` | `PATCH /move-task-orders/{moveTaskOrderID}/post-counseling-info` | `update post counseling info`|
 | `fetch-mto-updates` | `GET /move-task-orders` | `Fetch all MTOs available to prime`|
+| `support-list-mtos` | `GET /move-task-orders` | `Fetch all MTOs`|
 | `support-create-move-task-order` | `POST /move-task-orders` | `Create a MoveTaskOrder`|
 | `support-get-move-task-order` | `GET /move-task-orders/{moveTaskOrderID}` | `Get an individual mto`|
 | `support-update-move-task-order-status` | `PATCH /move-task-orders/{moveTaskOrderID}/status` | `Make mto available to prime`|
