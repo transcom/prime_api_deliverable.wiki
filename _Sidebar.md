@@ -16,4 +16,5 @@
   * [Prime API Client](https://github.com/transcom/prime_api_deliverable/wiki/Prime-API-Client)
   * [Postman](https://github.com/transcom/prime_api_deliverable/wiki/Using-Postman)
 * [Glossary](https://github.com/transcom/prime_api_deliverable/wiki/Glossary)
+  * [Service Codes](https://github.com/transcom/prime_api_deliverable/wiki/Service-Codes)
 * [Sequence Diagram](https://github.com/transcom/prime_api_deliverable/wiki/Sequence-Diagram)
