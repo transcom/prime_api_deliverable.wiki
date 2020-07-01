@@ -1,4 +1,4 @@
-This is the list of service items and their associated service code, sorted by category.
+This is the list of service items and their associated service code, grouped by category.
 
 ## Service Codes & Service Items
 | Category | Service Code | Service Item Name|
