@@ -1,56 +1,55 @@
-This is the list of service items and their associated service code.
+This is the list of service items and their associated service code, sorted by category.
 
 ## Service Codes & Service Items
-| Service Code | Service Item |
-| ------------- | ------------- |
-| DLH | Dom. Linehaul |
-| DSH | Dom. Shorthaul
-| DPK | Dom. Packing |
-| DCRT | Dom. Crating |
-| ICRT | Int'l. Crating |
-| MS | Shipment Mgmt. Services |
-| CS | Counseling Services |
-| DOP | Dom. Origin Price |
-| DOFSIT | Dom. Origin 1st Day SIT |
-| DOASIT | Dom. Origin Add'l SIT |
-| DOPSIT | Dom. Origin SIT Pickup |
-| DUPK | Dom. Unpacking |
-| DUCRT | Dom. Uncrating |
-| DOSHUT | Dom. Origin Shuttle Service |
-| IOOLH | Int'l. O->O Shipping & LH |
-| IOOUB | Int'l. O->O UB |
-| ICOLH | Int'l. C->O Shipping & LH |
-| ICOUB | Int'l. C->O UB |
-| IOCLH | Int'l. O->C Shipping & LH |
-| IOCUB | Int'l. O->C UB |
-| IHPK | Int'l. HHG Pack |
-| IHUPK | Int'l. HHG Unpack |
-| IUBPK | Int'l. UB Pack |
-| IUBUPK | Int'l. UB Unpack |
-| IOFSIT | Int'l. Origin 1st Day SIT |
-| IOASIT | Int'l. Origin Add'l Day SIT |
-| IOPSIT | Int'l. Origin SIT Pickup
-| IUCRT | Int'l. Uncrating |
-| IOSHUT | Int'l. Origin Shuttle Service |
-| NSTH | NonStd. HHG |
-| NSTUB | NonStd. UB |
-| DDP | Dom. Destination Price |
-| DDFSIT | Dom. Destination 1st Day SIT |
-| DDASIT | Dom. Destination Add'l SIT |
-| DDDSIT | Dom. Destination SIT Delivery |
-| DDSHUT | Dom. Destination Shuttle Service |
-| IDFSIT | Int'l. Destination 1st Day SIT |
-| IDASIT | Int'l. Destination Add'l Day SIT |
-| IDDSIT | Int'l. Destination SIT Delivery |
-| IDSHUT | Int'l. Destination Shuttle Service |
-| FSC | Fuel Surcharge |
-| DMHF | Dom. Mobile Home Factor |
-| DBTF | Dom. Tow Away Boat Factor |
-| DBHF | Dom. Haul Away Boat Factor |
-| IBTF | Int’l. Tow Away Boat Factor |
-| IBHF | Int’l. Haul Away Boat Factor |
-| DNPKF | Dom. NTS Packing Factor |
-| INPKF | Int’l. NTS Packing Factor |
-| DCRTSA | Dom. Crating - Standalone |
-| ICRTSA | Int'l. Crating - Standalone |
-| STEST | Test Service |
+| Category | Service Code | Service Item Name|
+| ------------- | ------------- | ------------- |
+| One-off | MS | Shipment Mgmt. Services |
+| One-off | CS | Counseling Services |
+| Domestic | DLH | Dom. Linehaul |
+| Domestic | DSH | Dom. Shorthaul
+| Domestic | DOP | Dom. Origin Price |
+| Domestic | DDP | Dom. Destination Price |
+| Domestic | DOFSIT | Dom. Origin 1st Day SIT |
+| Domestic | DDFSIT | Dom. Destination 1st Day SIT |
+| Domestic | DOASIT | Dom. Origin Add'l SIT |
+| Domestic | DDASIT | Dom. Destination Add'l SIT |
+| Domestic | DOPSIT | Dom. Origin SIT Pickup |
+| Domestic | DDDSIT | Dom. Destination SIT Delivery |
+| Domestic | DPK | Dom. Packing |
+| Domestic | DUPK | Dom. Unpacking |
+| Domestic | DCRT | Dom. Crating |
+| Domestic | DCRTSA | Dom. Crating - Standalone |
+| Domestic | DUCRT | Dom. Uncrating |
+| Domestic | DOSHUT | Dom. Origin Shuttle Service |
+| Domestic | DDSHUT | Dom. Destination Shuttle Service |
+| International | IOOLH | Int'l. O->O Shipping & LH |
+| International | IOOUB | Int'l. O->O UB |
+| International | ICOLH | Int'l. C->O Shipping & LH |
+| International | ICOUB | Int'l. C->O UB |
+| International | IOCLH | Int'l. O->C Shipping & LH |
+| International | IOCUB | Int'l. O->C UB |
+| International | IHPK | Int'l. HHG Pack |
+| International | IHUPK | Int'l. HHG Unpack |
+| International | IUBPK | Int'l. UB Pack |
+| International | IUBUPK | Int'l. UB Unpack |
+| International | IOFSIT | Int'l. Origin 1st Day SIT |
+| International | IDFSIT | Int'l. Destination 1st Day SIT |
+| International | IOASIT | Int'l. Origin Add'l Day SIT |
+| International | IDASIT | Int'l. Destination Add'l Day SIT |
+| International | IOPSIT | Int'l. Origin SIT Pickup
+| International | IDDSIT | Int'l. Destination SIT Delivery |
+| International | ICRT | Int'l. Crating |
+| International | ICRTSA | Int'l. Crating - Standalone |
+| International | IUCRT | Int'l. Uncrating |
+| International | IOSHUT | Int'l. Origin Shuttle Service |
+| International | IDSHUT | Int'l. Destination Shuttle Service |
+| Non-Standard | NSTH | NonStd. HHG |
+| Non-Standard | NSTUB | NonStd. UB |
+| Factors | FSC | Fuel Surcharge |
+| Factors | DMHF | Dom. Mobile Home Factor |
+| Factors | DBTF | Dom. Tow Away Boat Factor |
+| Factors | DBHF | Dom. Haul Away Boat Factor |
+| Factors | IBTF | Int’l. Tow Away Boat Factor |
+| Factors | IBHF | Int’l. Haul Away Boat Factor |
+| Factors | DNPKF | Dom. NTS Packing Factor |
+| Factors | INPKF | Int’l. NTS Packing Factor |
