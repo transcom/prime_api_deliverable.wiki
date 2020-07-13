@@ -1,5 +1,5 @@
 Copying the `.envrc.local.template` gives you some environment variables needed to start using the application. But it is missing one value for `LOGIN_GOV_SECRET_KEY`. We need to generate a value for it which is a PEM encoded PKCS8 value.
-  * Run `openssl genrsa -f4 -out private.txt 4096` which creates a private.txt file in your project
+  * Run `openssl genrsa -f4 -out private.txt 4096` which creates a `private.txt` file in your project
   * Then, run `openssl pkcs8 -topk8 -inform pem -in private.txt -outform PEM -nocrypt -out private8.txt` which creates a `private8.txt` file in your current directory
   * Copy the value inside the generated `private8.txt` file and assign it to the `LOGIN_GOV_SECRET_KEY` located in the `.envrc.local`. It would look something like:
 
