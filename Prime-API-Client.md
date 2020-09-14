@@ -41,6 +41,7 @@ Available Commands:
   support-get-mto-payment-request.       Get all payment requests for a given MTO
   update-mto-post-counseling-information update post counseling info
   support-update-mto-shipment            Update MTO shipment
+  update-mto-shipment-address            Update MTO shipment address
 
 Flags:
       --cac                   Use a CAC for authentication
@@ -74,6 +75,7 @@ Our examples take advantage of the jq library, which was installed as a dependen
 | `create-upload` | `POST /payment-requests/{paymentRequestID}/uploads` | `Create payment request upload`
 | `support-update-mto-shipment` | `PUT /mto-shipments/{mtoShipmentID}` | `Update MTO shipment`|
 | `update-mto-post-counseling-info` | `PATCH /move-task-orders/{moveTaskOrderID}/post-counseling-info` | `update post counseling info`|
+| `update-mto-shipment-address` | `PUT /mto-shipments/{mtoShipmentID}/addresses/{addressID}` | `Update MTO shipment address`|
 | `fetch-mto-updates` | `GET /move-task-orders` | `Fetch all MTOs available to prime`|
 | `support-list-mtos` | `GET /move-task-orders` | `Fetch all MTOs`|
 | `support-create-move-task-order` | `POST /move-task-orders` | `Create a MoveTaskOrder`|
