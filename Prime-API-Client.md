@@ -40,7 +40,7 @@ Available Commands:
   support-update-payment-request-status  Update payment request status for prime
   support-get-mto-payment-request.       Get all payment requests for a given MTO
   update-mto-post-counseling-information update post counseling info
-  support-update-mto-shipment            Update MTO shipment
+  update-mto-shipment                    Update MTO shipment
   update-mto-shipment-address            Update MTO shipment address
 
 Flags:
@@ -73,7 +73,7 @@ Our examples take advantage of the jq library, which was installed as a dependen
 | `create-mto-shipment` | `POST /mto-shipments` | `Create MTO shipment`|
 | `create-payment-request` | `POST /payment-requests` | `Create payment request`|
 | `create-upload` | `POST /payment-requests/{paymentRequestID}/uploads` | `Create payment request upload`
-| `support-update-mto-shipment` | `PUT /mto-shipments/{mtoShipmentID}` | `Update MTO shipment`|
+| `update-mto-shipment` | `PUT /mto-shipments/{mtoShipmentID}` | `Update MTO shipment`|
 | `update-mto-post-counseling-info` | `PATCH /move-task-orders/{moveTaskOrderID}/post-counseling-info` | `update post counseling info`|
 | `update-mto-shipment-address` | `PUT /mto-shipments/{mtoShipmentID}/addresses/{addressID}` | `Update MTO shipment address`|
 | `fetch-mto-updates` | `GET /move-task-orders` | `Fetch all MTOs available to prime`|
