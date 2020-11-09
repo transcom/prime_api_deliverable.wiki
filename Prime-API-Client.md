@@ -39,7 +39,8 @@ Available Commands:
   support-update-mto-shipment-status     Update MTO shipment status for prime
   support-update-payment-request-status  Update payment request status for prime
   support-get-mto-payment-request.       Get all payment requests for a given MTO
-  update-mto-post-counseling-information update post counseling info
+  update-mto-agent                       Update an agent associated with an MTO shipment
+  update-mto-post-counseling-information Update post counseling info
   update-mto-shipment                    Update MTO shipment
   update-mto-shipment-address            Update MTO shipment address
 
