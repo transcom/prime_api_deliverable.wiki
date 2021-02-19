@@ -36,6 +36,8 @@ If you are planning to use [Postman](https://www.getpostman.com/) for testing th
   * **CRT File** `config/tls/devlocal-mtls.cer`
   * **KEY File** `config/tls/devlocal-mtls.key`
 
+The `config/tls` folder is located within the project's root directory.
+
 
 <img src="https://github.com/transcom/prime_api_deliverable/blob/master/images/postman_client_cert.png" width="75%" alt="Postman client cert settings">
 
