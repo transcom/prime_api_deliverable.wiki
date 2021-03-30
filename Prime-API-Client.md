@@ -25,6 +25,7 @@ Usage:
 
 Available Commands:
   completion                             Generates bash completion scripts
+  create-mto-agent                       Create mto agent
   create-mto-service-item                Create mto service item
   create-mto-shipment                    Create MTO shipment
   create-payment-request                 Create payment request
@@ -70,6 +71,7 @@ Our examples take advantage of the jq library, which was installed as a dependen
 
 | Commands | API Endpoint| Description|
 | ------------- | ------------- | ------------- |
+| `create-mto-agent` | `POST /mto-shipments/{mtoShipmentID}/agents` | `Create MTO agent associated with MTO Shipment` |
 | `create-mto-service-item` | `POST /mto-service-items` | `Create mto service item`|
 | `create-mto-shipment` | `POST /mto-shipments` | `Create MTO shipment`|
 | `create-payment-request` | `POST /payment-requests` | `Create payment request`|
