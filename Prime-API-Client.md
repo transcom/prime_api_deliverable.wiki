@@ -237,7 +237,7 @@ You should have received it the last time you updated the object but can also fi
 
 ### Command: `update-mto-shipment`
 * Updates an existing mto shipment
-  * `PUT /mto-shipments/{mtoShipmentID}`
+  * `PATCH /mto-shipments/{mtoShipmentID}`
 
 You can see documentation of the endpoint in the [Redoc](https://github.com/transcom/prime_api_deliverable/wiki/API-Endpoints) to get the details. 
 
