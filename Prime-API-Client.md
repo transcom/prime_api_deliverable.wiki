@@ -78,7 +78,7 @@ Our examples take advantage of the jq library, which was installed as a dependen
 | `create-payment-request` | `POST /payment-requests` | `Create payment request`|
 | `create-upload` | `POST /payment-requests/{paymentRequestID}/uploads` | `Create payment request upload`
 | `update-mto-agent` | `PUT /mto-shipments/{mtoShipmentID}/agents/{agentID}` | `Update MTO agent associated with MTO shipment`
-| `update-mto-shipment` | `PUT /mto-shipments/{mtoShipmentID}` | `Update MTO shipment`|
+| `update-mto-shipment` | `PATCH /mto-shipments/{mtoShipmentID}` | `Update MTO shipment`|
 | `update-mto-post-counseling-info` | `PATCH /move-task-orders/{moveTaskOrderID}/post-counseling-info` | `update post counseling info`|
 | `update-mto-shipment-address` | `PUT /mto-shipments/{mtoShipmentID}/addresses/{addressID}` | `Update MTO shipment address`|
 | `fetch-mto-updates` | `GET /move-task-orders` | `Fetch all MTOs available to prime`|
