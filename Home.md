@@ -13,8 +13,8 @@ This wiki contains documentation on the latest version of the Prime API, Milesto
 
 ### Web links
 You can view the documentation from master directly using these links. 
-* **[Milmove Prime API Documentation](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/transcom/mymove/master/swagger/prime.yaml)**
-* **[Milmove Support API Documentation](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/transcom/mymove/master/swagger/support.yaml)**
+* **[Milmove Prime API Documentation](https://transcom.github.io/mymove-docs/api/prime)**
+* **[Milmove Support API Documentation](https://transcom.github.io/mymove-docs/api/support)**
 
 ### First steps
 The [[Getting Started|Getting-Started]] guide is a great place to start. 
